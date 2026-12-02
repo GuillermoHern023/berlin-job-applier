@@ -35,8 +35,8 @@
     "why_fits": "Strong Product Management fit. Matches keywords: stakeholder, milestone, coordination, initiative, product management, product owner.",
     "days_ago": 12,
     "posted_ago": "12 days ago (2026-11-20)",
-    "applicants_num": 64,
-    "applicants_text": "🟡 64 applicants",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -50,7 +50,7 @@
       ],
       "cover_letter_paragraphs": [
         "I am writing to apply for the Working Student (f/m/d) – Product Management for SAP Business AI role at SAP. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
-        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I manage AI chatbot and voicebot prompting, FAQs, and knowledge bases across hundreds of thousands of customer conversations, and built an internal AI Conversation QA & Evaluation web tool with automated workflows and bulk-review evaluation pipelines.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I partnered closely with product managers and engineers to scope features, define user requirements, and roll out production web tools and AI knowledge bases across 9 European markets.",
         "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
         "What particularly excites me about SAP is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Working Student (f/m/d) – Product Management for SAP Business AI role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
       ]
@@ -168,6 +168,540 @@
     }
   },
   {
+    "id": "7961a25f30",
+    "title": "Working Student (w/m/d) - SAP HANA Cloud Infrastructure",
+    "company": "SAP",
+    "location": "Berlin, BE, Germany",
+    "job_url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000162052409-working-student-w-m-d-sap-hana-cloud-infrastructure-",
+    "source": "Indeed",
+    "date_posted": "2026-11-17",
+    "date_found": "2026-11-17 17:55",
+    "salary": "",
+    "description": "**Job Description**\n\n**What you bring**\n\nDon't worry if you don't check every box - we'll teach you what you need to know!\n\n* Currently enrolled at a university or university of applied sciences in computer science, information systems, or a related field\n* Basic programming knowledge - preferably Python or Go\n* Basic understanding of cloud platforms (AWS, Azure, or GCP) - if you've logged in and provisioned a few resources, that's a good start!\n* Bonus: Experience with Kubernetes, Docker, AI coding assistants (e.g., Claude Code, Codex) or agentic AI\n* Curiosity, willingness to ask questions, and a collaborative mindset\n* (Very) good English language skills\n* Working from the office in Berlin is required\n\n**What you'll build**\n\nAs a working student (f/m/d), you'll learn and contribute to cloud infrastructure projects. Your focus will be:\n\n* Learn and support the development of tooling around cluster lifecycle management across multiple cloud providers (AWS, Azure, GCP)\n* Contribute to our automation initiatives that accelerate Kubernetes cluster lifecycle management\n* Extend and maintain Python and Go (cli-) tools\n* Help explore and implement meaningful solutions leveraging AI to further automate our infrastructure processes\n\nYou'll be mentored by experienced developers who will help you understand the concepts and grow your skills. Your working hours will be flexible with a maximum of 20 hours per week during the semester (hourly wage), and up to 40 hours during semester breaks.\n\n**Where you belong**  \nOur team is part of the Database Cloud Infrastructure (DBCI) unit within SAP HANA Cloud. We're the team responsible for landscape lifecycle management- which means creation, upgrade, and cleanup of interconnected Kubernetes clusters across multiple regions and cloud providers (AWS, Azure, GCP) so that SAP HANA Cloud can run reliably worldwide.\n\n*Your set of application documents should contain a cover letter, a resume in table form, school leaving certificates, certificate of enrollment, current university transcript of records, copies of any academic degrees already earned, and if available, references from former employers (including internships). Please also describe your experience and skills in foreign languages and computer programs / programming languages.*\n\n*This is a SAP global, strategic, paid working student position that provides students with opportunities to find purpose in their careers.*\n\n*#Workingstudent #Werkstudent #Germany #Deutschland #Student* *#LIHybrid* *#SAPGermanStudentsCareers #SAPNextGen*\n\n **Additional Information**\n\nAbout SAP  \nWith a global network of customers, partners, employees, and thought leaders, SAP helps the world run better and improves people’s lives.  \nAs a leader in enterprise applications and business AI, SAP stands at the nexus of business and technology. For over 50 years, organizations have trusted SAP to bring out their best by uniting business-critical operations spanning finance, procurement, HR, supply chain, and customer experience.\n\nWe win with inclusion  \nSAP’s culture of inclusion, focus on health and well-being, and flexible working models help ensure that everyone – regardless of background – feels included and can run at their best. At SAP, we believe we are made stronger by the unique capabilities and qualities that each person brings to our company, and we invest in our employees to inspire confidence and help everyone realize their full potential. We ultimately believe in unleashing all talent and creating a better world.  \nSAP is committed to the values of Equal Employment Opportunity and provides accessibility accommodations to applicants with physical and/or mental disabilities. If you are interested in applying for employment with SAP and are in need of accommodation or special assistance to navigate our website or to complete your application, please send an e-mail with your request to Recruiting Operations Team: Careers@sap.com.  \nFor SAP employees: Only permanent roles are eligible for the SAP Employee Referral Program, according to the eligibility rules set in the SAP Referral Policy. Specific conditions may apply for roles in Vocational Training.  \nQualified applicants will receive consideration for employment without regard to their age, race, religion, national origin, ethnicity, gender (including pregnancy, childbirth, et al), sexual orientation, gender identity or expression, protected veteran status, or disability, in compliance with applicable federal, state, and local legal requirements.\n\nAI Usage in the Recruitment Process  \nFor information on the responsible use of AI in our recruitment process, please refer to our Guidelines for Ethical Usage of AI in the Recruiting Process.  \nPlease note that any violation of these guidelines may result in disqualification from the hiring process.",
+    "status": "Not Interested",
+    "cv_pdf": "C:\\Users\\guill\\Desktop\\Tools\\job-applier\\output\\applications\\SAP_7961a25f30\\Guillermo_Hernandez_CV_SAP.pdf",
+    "cover_letter_pdf": "C:\\Users\\guill\\Desktop\\Tools\\job-applier\\output\\applications\\SAP_7961a25f30\\Guillermo_Hernandez_Cover_Letter_SAP.pdf",
+    "cv_url": "files/applications/SAP_7961a25f30/Guillermo_Hernandez_CV_SAP.pdf",
+    "cover_letter_url": "files/applications/SAP_7961a25f30/Guillermo_Hernandez_Cover_Letter_SAP.pdf",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "ai_automation",
+    "category_label": "AI Operations & Automation",
+    "match_score": 99,
+    "language_req": "English Friendly (B1 OK)",
+    "extracted_pay": "💰 ~€18–22/h (~€1558–€1905/mo)",
+    "matched_keywords": [
+      "ai",
+      "automation",
+      "llm",
+      "cloud",
+      "agent",
+      "tooling",
+      "erp",
+      "initiative"
+    ],
+    "why_fits": "Strong AI Operations & Automation fit. Matches keywords: ai, automation, llm, cloud, agent, tooling.",
+    "days_ago": 15,
+    "posted_ago": "15 days ago (2026-11-17)",
+    "applicants_num": 999,
+    "applicants_text": "Direct Portal (No counter)",
+    "work_model": "Hybrid (Home Office)",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Working Student (w/m/d) - SAP HANA Cloud Infrastructure role at SAP. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I built a centralized Google Reviews & Trustpilot web portal with template-based smart reply suggestions and a one-click approval workflow, automated customer feedback classification across hundreds of European branch locations, and developed automated Price-Lead Offer Email workflows via REST APIs.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about SAP is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Working Student (w/m/d) - SAP HANA Cloud Infrastructure role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    },
+    "commute": {
+      "commute_minutes": 22,
+      "within_limit": true,
+      "badge": "🚇 ~22 min (S1 Direct)",
+      "summary": "Estimated transit: ~22 min from Söhtstr. 16 via BVG/S-Bahn",
+      "transit_route": "S1 Lichterfelde West -> BVG (~22 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€18–22/h",
+      "display": "💰 ~€18–22/h (~€1558–€1905/mo)",
+      "range_text": "~€18 – €22 / hour (Berlin Tech Benchmark)",
+      "monthly_estimate": "~€1558 – €1905 / month (at 20h/wk)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Enterprise (+premium)",
+      "pays_min_16": true
+    },
+    "is_english_friendly": true,
+    "employment_type": "WERKSTUDENT",
+    "employment_label": "🎓 Werkstudent (Max 20h/wk)",
+    "is_student_legal": true,
+    "direct_apply_url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000162052409-working-student-w-m-d-sap-hana-cloud-infrastructure-",
+    "pays_min_16": true,
+    "benefits": [
+      {
+        "category": "remote",
+        "icon": "🏠",
+        "label": "Home Office / Hybrid"
+      },
+      {
+        "category": "transit",
+        "icon": "🚆",
+        "label": "Deutschlandticket (SAP Perk)"
+      },
+      {
+        "category": "hardware",
+        "icon": "💻",
+        "label": "High-End Laptop & Tech"
+      }
+    ],
+    "tailored_application": {
+      "analysis": {
+        "category_id": "ai_automation",
+        "category_label": "AI Operations & Automation",
+        "match_score": 99,
+        "language_req": "English Friendly (B1 OK)",
+        "is_english_friendly": true,
+        "employment_type": "WERKSTUDENT",
+        "employment_label": "🎓 Werkstudent (Max 20h/wk)",
+        "is_student_legal": true,
+        "pays_min_16": true,
+        "benefits": [
+          {
+            "category": "remote",
+            "icon": "🏠",
+            "label": "Home Office / Hybrid"
+          },
+          {
+            "category": "transit",
+            "icon": "🚆",
+            "label": "Deutschlandticket (SAP Perk)"
+          },
+          {
+            "category": "hardware",
+            "icon": "💻",
+            "label": "High-End Laptop & Tech"
+          }
+        ],
+        "extracted_pay": "💰 ~€18–22/h (~€1558–€1905/mo)",
+        "matched_keywords": [
+          "ai",
+          "automation",
+          "llm",
+          "cloud",
+          "agent",
+          "tooling",
+          "erp",
+          "initiative"
+        ],
+        "why_fits": "Strong AI Operations & Automation fit. Matches keywords: ai, automation, llm, cloud, agent, tooling.",
+        "commute": {
+          "commute_minutes": 22,
+          "within_limit": true,
+          "badge": "🚇 ~22 min (S1 Direct)",
+          "summary": "Estimated transit: ~22 min from Söhtstr. 16 via BVG/S-Bahn",
+          "transit_route": "S1 Lichterfelde West -> BVG (~22 min)"
+        },
+        "compensation": {
+          "is_estimated": true,
+          "badge": "💰 ~€18–22/h",
+          "display": "💰 ~€18–22/h (~€1558–€1905/mo)",
+          "range_text": "~€18 – €22 / hour (Berlin Tech Benchmark)",
+          "monthly_estimate": "~€1558 – €1905 / month (at 20h/wk)",
+          "source": "Berlin Benchmark Estimate",
+          "tier": "Enterprise (+premium)",
+          "pays_min_16": true
+        }
+      },
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "selected_skills": [
+        "AI Evaluation Tools, Prompting & Knowledge Bases",
+        "Low-Code Workflow Automation & Internal Tooling",
+        "Multi-Market Project Rollout & Agile Delivery",
+        "Quantitative Analysis on Complex Datasets",
+        "SQL Reporting & Disorganized Data Structuring",
+        "Cross-Functional Stakeholder Management"
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Working Student (w/m/d) - SAP HANA Cloud Infrastructure role at SAP. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I manage AI chatbot and voicebot prompting, FAQs, and knowledge bases across hundreds of thousands of customer conversations, and built an internal AI Conversation QA & Evaluation web tool with automated workflows and bulk-review evaluation pipelines.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about SAP is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Working Student (w/m/d) - SAP HANA Cloud Infrastructure role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
+    "id": "abfeb18c41",
+    "title": "SAP iXp Intern (f/m/d) - Adoption & Consumption Operations",
+    "company": "SAP",
+    "location": "Berlin, Berlin, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4474250859",
+    "source": "Linkedin",
+    "date_posted": "2026-11-16",
+    "date_found": "2026-11-16 23:56",
+    "salary": "",
+    "description": "We help the world run better At SAP, we keep it simple: you bring your best to us, and we'll bring out the best in you. We're builders touching over 20 industries and 80% of global commerce, and we need your unique talents to help shape what's next. The work is challenging – but it matters. You'll find a place where you can be yourself, prioritize your wellbeing, and truly belong. What's in it for you? Constant learning, skill growth, great benefits, and a team that wants you to grow and succeed. About The Role You'll support the team in two areas: how we run our projects, and how we work with data. You'll use AI tools, agents and skills every day to prepare meetings, summarize outcomes, analyze data and automate recurring tasks, and you'll help us find new ways to apply them. In project management, your focus will be on post-merger integration: you'll help integrate portfolios that SAP has acquired. This is a good fit if you like structure, enjoy working with people, are curious about what the numbers show, and want hands-on experience with AI in a real business setting. What You'll Do Project management &amp; post-merger integration: Support project management for the post-merger integration of acquired portfolios by tracking timelines, dependencies and open points across workstreams Organize and prepare team and stakeholder meetings, including agendas, materials, notes and follow-ups Keep the project action trackers up to date and help make sure open items get followed up Summarize outcomes, decisions and next steps, and share them with the right audiences Maintain project status materials and updates for leadership reviews Analytics &amp; Reporting Create ad-hoc reports and analyses that answer business questions from the team and stakeholders Help maintain and improve dashboards in SAP Analytics Cloud and other BI tools Gather and document requirements for new reports or enhancements Identify ways to automate recurring reporting tasks based on AI Agents &amp; Skills What You’ll Bring We’re looking for someone who takes the initiative, perseveres, and stays curious. You like to work on meaningful innovative projects and are energized by lifelong learning. Currently enrolled in a Master's program in business, economics, information systems or a related field Strong organizational skills: you keep track of details and follow through Clear, structured communication in English, both written and spoken, German is a plus An analytical mindset and confidence working with data in Excel or similar tools Solid PowerPoint skills Previous internship or working student experience in operations, consulting, project management or analytics A proactive attitude and the confidence to ask questions and suggest improvements Working from Berlin office is required. If you are applying from outside the area, please mention your relocation plans or preferences in your CV (Relocation costs are not reimbursed by the manager/employer) Nice To Have First experience with BI tools such as SAP Analytics Cloud, Power BI or Tableau Interest &amp; first experience in using AI tools to work more efficiently Where You Belong Be part of SAP Next Gen, a global community for students, universities, schools and educational partners, who are passionate about innovation and technology. Culture of Collaboration: Partner with experienced SAP colleagues and expert mentors who will support your growth. Grow professionally through personalized mentoring, coaching, and career development support. Project-driven Experience: Kickstart your career with hands-on learning experience, making an impact from day one by contributing to meaningful projects that help the world run better. You’ll have endless learning resources at your fingertips and gain future-ready skills from a variety of virtual, in-person, and hybrid learning sessions, cultivated just for you, and aligned with our learning approach. Gain Visibility: Build relationships with leaders and peers across teams and functions. Showcase your ideas, skills, and creativity in a global, fast-paced environment. Open doors for future career opportunities within SAP and beyond. The Team The Adoption &amp; Consumption Practices And Platform Team Lives end-to-end responsibility for business practices such as solution adoption planning, demand generation, renewal risk management Defines supporting infrastructure for customer-facing colleagues for improving customer satisfaction and driving adoption and consumption of our solutions Manages business requirements from customer-facing roles on systems, processes and analytics in close collaboration with the internal IT organization Introduces innovative instruments built on the newest technologies such as Artificial Intelligence to customer success management teams Follow @LifeatSAP on Instagram and don't miss anything about our experiences worldwide! #SAPNextGen Bring out your best SAP innovations help more than four hundred thousand customers worldwide work together more efficiently and use business insight more effectively. Originally known for leadership in enterprise resource planning (ERP) software, SAP has evolved to become a market leader in end-to-end business application software and related services for database, analytics, intelligent technologies, and experience management. As a cloud company with two hundred million users and more than one hundred thousand employees worldwide, we are purpose-driven and future-focused, with a highly collaborative team ethic and commitment to personal development. Whether connecting global industries, people, or platforms, we help ensure every challenge gets the solution it deserves. At SAP, you can bring out your best. We win with inclusion SAP’s culture of inclusion, focus on health and well-being, and flexible working models help ensure that everyone – regardless of background – feels included and can run at their best. At SAP, we believe we are made stronger by the unique capabilities and qualities that each person brings to our company, and we invest in our employees to inspire confidence and help everyone realize their full potential. We ultimately believe in unleashing all talent and creating a better world. SAP is committed to the values of Equal Employment Opportunity and provides accessibility accommodations to applicants with physical and/or mental disabilities. If you are interested in applying for employment with SAP and are in need of accommodation or special assistance to navigate our website or to complete your application, please send an e-mail with your request to Recruiting Operations Team: Careers@sap.com. For SAP employees: Only permanent roles are eligible for the SAP Employee Referral Program, according to the eligibility rules set in the SAP Referral Policy. Specific conditions may apply for roles in Vocational Training. AI Usage in the Recruitment Process For information on the responsible use of AI in our recruitment process, please refer to our Guidelines for Ethical Usage of AI in the Recruiting Process. Please note that any violation of these guidelines may result in disqualification from the hiring process. Requisition ID: 458038 | Work Area: Corporate Operations | Expected Travel: 0 - 10% | Career Status: Student | Employment Type: Limited Full Time | Additional Locations:",
+    "status": "Not Interested",
+    "cv_pdf": "C:\\Users\\guill\\Desktop\\Tools\\job-applier\\output\\applications\\SAP_abfeb18c41\\Guillermo_Hernandez_CV_SAP.pdf",
+    "cover_letter_pdf": "C:\\Users\\guill\\Desktop\\Tools\\job-applier\\output\\applications\\SAP_abfeb18c41\\Guillermo_Hernandez_Cover_Letter_SAP.pdf",
+    "cv_url": "files/applications/SAP_abfeb18c41/Guillermo_Hernandez_CV_SAP.pdf",
+    "cover_letter_url": "files/applications/SAP_abfeb18c41/Guillermo_Hernandez_Cover_Letter_SAP.pdf",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "cx_operations",
+    "category_label": "Business & Data Operations",
+    "match_score": 99,
+    "language_req": "English + Basic/B1 German OK",
+    "extracted_pay": "💰 ~€1700–2200/mo (Internship)",
+    "matched_keywords": [
+      "ai",
+      "artificial intelligence",
+      "cloud",
+      "bot",
+      "agent",
+      "erp",
+      "project management",
+      "stakeholder"
+    ],
+    "why_fits": "Strong Business & Data Operations fit. Matches keywords: ai, artificial intelligence, cloud, bot, agent, erp.",
+    "days_ago": 16,
+    "posted_ago": "16 days ago (2026-11-16)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
+    "work_model": "Hybrid (Home Office)",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the SAP iXp Intern (f/m/d) - Adoption & Consumption Operations role at SAP. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I built a centralized Google Reviews & Trustpilot web portal with template-based smart reply suggestions and a one-click approval workflow, automated customer feedback classification across hundreds of European branch locations, and developed automated Price-Lead Offer Email workflows via REST APIs.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about SAP is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the SAP iXp Intern (f/m/d) - Adoption & Consumption Operations role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    },
+    "commute": {
+      "commute_minutes": 22,
+      "within_limit": true,
+      "badge": "🚇 ~22 min (S1 Direct)",
+      "summary": "Estimated transit: ~22 min from Söhtstr. 16 via BVG/S-Bahn",
+      "transit_route": "S1 Lichterfelde West -> BVG (~22 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€1700–2200/mo (~€20–25/h)",
+      "display": "💰 ~€1700–2200/mo (~€20–25/h) (Internship: ~€1700–2200/mo)",
+      "range_text": "~€20–25/h (at 20h/wk) · ~€1700 – €2200 / month",
+      "monthly_estimate": "~€1700 – €2200 / month (= ~€20–25/h @ 20h student | ~€9.8–12.7/h @ 40h)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Enterprise",
+      "pays_min_16": true
+    },
+    "is_english_friendly": true,
+    "employment_type": "INTERNSHIP",
+    "employment_label": "💼 Praktikum / Internship",
+    "is_student_legal": true,
+    "direct_apply_url": "https://jobs.sap.com/search/?q=SAP+iXp+Intern+%28f%2Fm%2Fd%29+-+Adoption+%26+Consumption+Operations&locationsearch=Berlin",
+    "pays_min_16": true,
+    "benefits": [
+      {
+        "category": "remote",
+        "icon": "🏠",
+        "label": "Home Office / Hybrid"
+      },
+      {
+        "category": "growth",
+        "icon": "🎓",
+        "label": "Learning & Training Budget"
+      },
+      {
+        "category": "transit",
+        "icon": "🚆",
+        "label": "Deutschlandticket (SAP Perk)"
+      },
+      {
+        "category": "hardware",
+        "icon": "💻",
+        "label": "High-End Laptop & Tech"
+      }
+    ],
+    "tailored_application": {
+      "analysis": {
+        "category_id": "cx_operations",
+        "category_label": "Business & Data Operations",
+        "match_score": 99,
+        "language_req": "English + Basic/B1 German OK",
+        "is_english_friendly": true,
+        "employment_type": "INTERNSHIP",
+        "employment_label": "💼 Praktikum / Internship",
+        "is_student_legal": true,
+        "pays_min_16": true,
+        "benefits": [
+          {
+            "category": "remote",
+            "icon": "🏠",
+            "label": "Home Office / Hybrid"
+          },
+          {
+            "category": "growth",
+            "icon": "🎓",
+            "label": "Learning & Training Budget"
+          },
+          {
+            "category": "transit",
+            "icon": "🚆",
+            "label": "Deutschlandticket (SAP Perk)"
+          },
+          {
+            "category": "hardware",
+            "icon": "💻",
+            "label": "High-End Laptop & Tech"
+          }
+        ],
+        "extracted_pay": "💰 ~€1700–2200/mo (~€20–25/h) (Internship: ~€1700–2200/mo)",
+        "matched_keywords": [
+          "ai",
+          "artificial intelligence",
+          "cloud",
+          "bot",
+          "agent",
+          "erp",
+          "project management",
+          "stakeholder"
+        ],
+        "why_fits": "Strong Business & Data Operations fit. Matches keywords: ai, artificial intelligence, cloud, bot, agent, erp.",
+        "commute": {
+          "commute_minutes": 22,
+          "within_limit": true,
+          "badge": "🚇 ~22 min (S1 Direct)",
+          "summary": "Estimated transit: ~22 min from Söhtstr. 16 via BVG/S-Bahn",
+          "transit_route": "S1 Lichterfelde West -> BVG (~22 min)"
+        },
+        "compensation": {
+          "is_estimated": true,
+          "badge": "💰 ~€1700–2200/mo (~€20–25/h)",
+          "display": "💰 ~€1700–2200/mo (~€20–25/h) (Internship: ~€1700–2200/mo)",
+          "range_text": "~€20–25/h (at 20h/wk) · ~€1700 – €2200 / month",
+          "monthly_estimate": "~€1700 – €2200 / month (= ~€20–25/h @ 20h student | ~€9.8–12.7/h @ 40h)",
+          "source": "Berlin Benchmark Estimate",
+          "tier": "Enterprise",
+          "pays_min_16": true
+        }
+      },
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "selected_skills": [
+        "Multi-Market Project Rollout & Agile Delivery",
+        "Quantitative Analysis on Complex Datasets",
+        "AI Evaluation Tools, Prompting & Knowledge Bases",
+        "Low-Code Workflow Automation & Internal Tooling",
+        "SQL Reporting & Disorganized Data Structuring",
+        "Cross-Functional Stakeholder Management"
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the SAP iXp Intern (f/m/d) - Adoption & Consumption Operations role at SAP. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I built a centralized Google Reviews & Trustpilot web portal with template-based smart reply suggestions and a one-click approval workflow, automated customer feedback classification across hundreds of European branch locations, and developed automated Price-Lead Offer Email workflows via REST APIs.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about SAP is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the SAP iXp Intern (f/m/d) - Adoption & Consumption Operations role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
+    "id": "7e9459061c",
+    "title": "Working Student (f/m/d) - Signavio Next Full-Stack Development & Engineering Automation",
+    "company": "SAP",
+    "location": "Berlin, Berlin, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4481901583",
+    "source": "Linkedin",
+    "date_posted": "2026-11-13",
+    "date_found": "2026-11-16 17:39",
+    "salary": "",
+    "description": "We help the world run better At SAP, we keep it simple: you bring your best to us, and we'll bring out the best in you. We're builders touching over 20 industries and 80% of global commerce, and we need your unique talents to help shape what's next. The work is challenging – but it matters. You'll find a place where you can be yourself, prioritize your wellbeing, and truly belong. What's in it for you? Constant learning, skill growth, great benefits, and a team that wants you to grow and succeed. What You Will Build You will work as a hands-on engineer inside a senior team that ships product at speed and to a high standard. Your work spans two areas: building agentic workflows that automate real engineering tasks at scale (such as programmatically rolling out integrations across multiple repositories that would otherwise require tedious manual effort) and contributing to full-stack client-facing features when needed. You will also help design and improve the team's AI-powered developer tooling, making the engineering workflow smarter and more efficient over time. You are expected to take ownership of your tasks end-to-end: understand the problem, explore solutions independently, ask focused questions when blocked, and follow through to delivery. You will work closely with experienced engineers who provide context, feedback, and guidance when needed, but you are expected to drive your own progress rather than wait for step-by-step instructions. Requirements What you bring Solid proficiency in TypeScript and React; a back-end language (Python or Java), Git, and effective debugging skills. Hands-on experience building with LLMs, ideally including agentic workflows that use tools and perform multi-step tasks. You understand the fundamentals, have built things yourself, and can explain your technical decisions. A self-starter mindset: you investigate problems independently, take initiative, and communicate blockers early rather than waiting for instructions or letting issues stall your progress. Clear, fluent communication in English. Ability to share and defend non-trivial code you've personally written during the interview process. Nice To Have Experience with agent frameworks or workflow automation tooling. Familiarity with product analytics / tracking SDKs and how they integrate into web applications. Experience with monorepo tooling, CI/CD pipelines, or developer experience improvements. Important! Please DO NOT apply if: You haven't actively coded in the last 6 months. You cannot demonstrate your skills through code you've personally written. You need step-by-step instructions for every task and are unwilling to investigate problems independently. You struggle to recognize when you're blocked, communicate that clearly, or ask for help when needed. Where you belong We are an engineering team with a high standard for producing quality work at a fast pace. We are looking to expand our team with a candidate that matches this standard. Your set of application documents should contain a cover letter, a resume in table form, school leaving certificates, certificate of enrollment, current university transcript of records, copies of any academic degrees already earned, and if available, references from former employers (including internships). Please also describe your experience and skills in foreign languages and computer programs / programming languages. This is a SAP global, strategic, paid working student position that provides students with opportunities to find purpose in their careers. #Workingstudent #Werkstudent #Germany #Deutschland #Student #SAPGermanStudentsCareers #SAPNextGen Bring out your best SAP innovations help more than four hundred thousand customers worldwide work together more efficiently and use business insight more effectively. Originally known for leadership in enterprise resource planning (ERP) software, SAP has evolved to become a market leader in end-to-end business application software and related services for database, analytics, intelligent technologies, and experience management. As a cloud company with two hundred million users and more than one hundred thousand employees worldwide, we are purpose-driven and future-focused, with a highly collaborative team ethic and commitment to personal development. Whether connecting global industries, people, or platforms, we help ensure every challenge gets the solution it deserves. At SAP, you can bring out your best. We win with inclusion SAP’s culture of inclusion, focus on health and well-being, and flexible working models help ensure that everyone – regardless of background – feels included and can run at their best. At SAP, we believe we are made stronger by the unique capabilities and qualities that each person brings to our company, and we invest in our employees to inspire confidence and help everyone realize their full potential. We ultimately believe in unleashing all talent and creating a better world. SAP is committed to the values of Equal Employment Opportunity and provides accessibility accommodations to applicants with physical and/or mental disabilities. If you are interested in applying for employment with SAP and are in need of accommodation or special assistance to navigate our website or to complete your application, please send an e-mail with your request to Recruiting Operations Team: Careers@sap.com. For SAP employees: Only permanent roles are eligible for the SAP Employee Referral Program, according to the eligibility rules set in the SAP Referral Policy. Specific conditions may apply for roles in Vocational Training. Qualified applicants will receive consideration for employment without regard to their age, race, religion, national origin, ethnicity, gender (including pregnancy, childbirth, et al), sexual orientation, gender identity or expression, protected veteran status, or disability, in compliance with applicable federal, state, and local legal requirements. Successful candidates might be required to undergo a background verification with an external vendor. AI Usage in the Recruitment Process For information on the responsible use of AI in our recruitment process, please refer to our Guidelines for Ethical Usage of AI in the Recruiting Process. Please note that any violation of these guidelines may result in disqualification from the hiring process. Requisition ID: 456970 | Work Area: Software-Design and Development | Expected Travel: 0 - 10% | Career Status: Student | Employment Type: Limited Part Time | Additional Locations:",
+    "status": "Not Interested",
+    "cv_pdf": "C:\\Users\\guill\\Desktop\\Tools\\job-applier\\output\\applications\\SAP_7e9459061c\\Guillermo_Hernandez_CV_SAP.pdf",
+    "cover_letter_pdf": "C:\\Users\\guill\\Desktop\\Tools\\job-applier\\output\\applications\\SAP_7e9459061c\\Guillermo_Hernandez_Cover_Letter_SAP.pdf",
+    "cv_url": "files/applications/SAP_7e9459061c/Guillermo_Hernandez_CV_SAP.pdf",
+    "cover_letter_url": "files/applications/SAP_7e9459061c/Guillermo_Hernandez_Cover_Letter_SAP.pdf",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "ai_automation",
+    "category_label": "AI Operations & Automation",
+    "match_score": 99,
+    "language_req": "English Friendly (B1 OK)",
+    "extracted_pay": "💰 ~€18–22/h (~€1558–€1905/mo)",
+    "matched_keywords": [
+      "ai",
+      "automation",
+      "llm",
+      "workflow",
+      "git",
+      "cloud",
+      "agent",
+      "tooling"
+    ],
+    "why_fits": "Strong AI Operations & Automation fit. Matches keywords: ai, automation, llm, workflow, git, cloud.",
+    "days_ago": 19,
+    "posted_ago": "19 days ago (2026-11-13)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
+    "work_model": "Flexibles Office",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Working Student (f/m/d) - Signavio Next Full-Stack Development & Engineering Automation role at SAP. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I partnered closely with product managers and engineers to scope features, define user requirements, and roll out production web tools and AI knowledge bases across 9 European markets.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about SAP is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Working Student (f/m/d) - Signavio Next Full-Stack Development & Engineering Automation role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    },
+    "commute": {
+      "commute_minutes": 22,
+      "within_limit": true,
+      "badge": "🚇 ~22 min (S1 Direct)",
+      "summary": "Estimated transit: ~22 min from Söhtstr. 16 via BVG/S-Bahn",
+      "transit_route": "S1 Lichterfelde West -> BVG (~22 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€18–22/h",
+      "display": "💰 ~€18–22/h (~€1558–€1905/mo)",
+      "range_text": "~€18 – €22 / hour (Berlin Tech Benchmark)",
+      "monthly_estimate": "~€1558 – €1905 / month (at 20h/wk)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Enterprise (+premium)",
+      "pays_min_16": true
+    },
+    "is_english_friendly": true,
+    "employment_type": "WERKSTUDENT",
+    "employment_label": "🎓 Werkstudent (Max 20h/wk)",
+    "is_student_legal": true,
+    "direct_apply_url": "https://jobs.sap.com/search/?q=Working+Student+%28f%2Fm%2Fd%29+-+Signavio+Next+Full-Stack+Development+%26+Engineering+Automation&locationsearch=Berlin",
+    "pays_min_16": true,
+    "benefits": [
+      {
+        "category": "transit",
+        "icon": "🚆",
+        "label": "Deutschlandticket (SAP Perk)"
+      },
+      {
+        "category": "hardware",
+        "icon": "💻",
+        "label": "High-End Laptop & Tech"
+      }
+    ],
+    "tailored_application": {
+      "analysis": {
+        "category_id": "ai_automation",
+        "category_label": "AI Operations & Automation",
+        "match_score": 99,
+        "language_req": "English Friendly (B1 OK)",
+        "is_english_friendly": true,
+        "employment_type": "WERKSTUDENT",
+        "employment_label": "🎓 Werkstudent (Max 20h/wk)",
+        "is_student_legal": true,
+        "pays_min_16": true,
+        "benefits": [
+          {
+            "category": "transit",
+            "icon": "🚆",
+            "label": "Deutschlandticket (SAP Perk)"
+          },
+          {
+            "category": "hardware",
+            "icon": "💻",
+            "label": "High-End Laptop & Tech"
+          }
+        ],
+        "extracted_pay": "💰 ~€18–22/h (~€1558–€1905/mo)",
+        "matched_keywords": [
+          "ai",
+          "automation",
+          "llm",
+          "workflow",
+          "git",
+          "cloud",
+          "agent",
+          "tooling"
+        ],
+        "why_fits": "Strong AI Operations & Automation fit. Matches keywords: ai, automation, llm, workflow, git, cloud.",
+        "commute": {
+          "commute_minutes": 22,
+          "within_limit": true,
+          "badge": "🚇 ~22 min (S1 Direct)",
+          "summary": "Estimated transit: ~22 min from Söhtstr. 16 via BVG/S-Bahn",
+          "transit_route": "S1 Lichterfelde West -> BVG (~22 min)"
+        },
+        "compensation": {
+          "is_estimated": true,
+          "badge": "💰 ~€18–22/h",
+          "display": "💰 ~€18–22/h (~€1558–€1905/mo)",
+          "range_text": "~€18 – €22 / hour (Berlin Tech Benchmark)",
+          "monthly_estimate": "~€1558 – €1905 / month (at 20h/wk)",
+          "source": "Berlin Benchmark Estimate",
+          "tier": "Enterprise (+premium)",
+          "pays_min_16": true
+        }
+      },
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "selected_skills": [
+        "AI Evaluation Tools, Prompting & Knowledge Bases",
+        "Low-Code Workflow Automation & Internal Tooling",
+        "Multi-Market Project Rollout & Agile Delivery",
+        "Quantitative Analysis on Complex Datasets",
+        "SQL Reporting & Disorganized Data Structuring",
+        "Cross-Functional Stakeholder Management"
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Working Student (f/m/d) - Signavio Next Full-Stack Development & Engineering Automation role at SAP. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I manage AI chatbot and voicebot prompting, FAQs, and knowledge bases across hundreds of thousands of customer conversations, and built an internal AI Conversation QA & Evaluation web tool with automated workflows and bulk-review evaluation pipelines.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about SAP is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Working Student (f/m/d) - Signavio Next Full-Stack Development & Engineering Automation role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
     "id": "4d7026b74d",
     "title": "Working Student (f/m/d) Procurement Data, Analytics & Digital Solutions",
     "company": "Omterra",
@@ -222,7 +756,7 @@
     },
     "direct_apply_url": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Working-Student-f-m-d-Procurement-Data-Analytics-Digital-Solutions/305991",
     "days_ago": 1,
-    "posted_ago": "🔥 1 day ago (2026-12-01)",
+    "posted_ago": "🔥 Yesterday (2026-12-01)",
     "applicants_num": 999,
     "applicants_text": "Direct Portal (No counter)",
     "work_model": "Flexibles Office",
