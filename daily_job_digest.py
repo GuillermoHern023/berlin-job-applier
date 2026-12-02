@@ -164,7 +164,9 @@ def prune_and_refresh_job_ages(jobs, max_days=10):
         else:
             j["posted_ago"] = f"{diff} days ago ({dp})"
 
-        if diff <= max_days:
+        status_l = str(j.get("status") or "").strip().lower()
+        # NEVER prune jobs the user has already acted on (Applied, Interview, Not Interested, Not Available, Archived, Rejected)
+        if status_l in ("applied", "interview", "not interested", "not available", "archived", "rejected") or diff <= max_days:
             fresh_jobs.append(j)
         else:
             pruned_count += 1
@@ -302,7 +304,7 @@ def build_job_cards_email_html(jobs_list, limit=6):
     # 1. Filter out jobs that the user is not interested in, archived, or already applied to
     active_jobs = [
         j for j in jobs_list
-        if str(j.get("status", "")).lower() not in ["applied", "not interested", "archived", "rejected"]
+        if str(j.get("status", "")).lower() not in ["applied", "interview", "not interested", "archived", "rejected"]
     ]
 
     # 2. Sort by Freshness first (days_ago 0 = Today, 1 = Yesterday), then by match_score

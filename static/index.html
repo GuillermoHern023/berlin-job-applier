@@ -1444,12 +1444,40 @@
       }
     }
 
+    const PROTECTED_STATUSES = ['applied', 'interview', 'not interested', 'not available', 'archived', 'rejected'];
+
     function applyLocalStatusOverrides(list, userKey) {
       try {
         const saved = JSON.parse(localStorage.getItem('job_status_' + userKey) || '{}');
+        const snapshots = JSON.parse(localStorage.getItem('job_snapshots_' + userKey) || '{}');
+        const existingIds = new Set();
         list.forEach(j => {
-          if (saved[j.id]) j.status = saved[j.id];
+          existingIds.add(j.id);
+          const serverSt = (j.status || '').toLowerCase();
+          if (saved[j.id]) {
+            // Never downgrade a server-confirmed 'Interview' back to 'Applied'
+            if (!(serverSt === 'interview' && saved[j.id].toLowerCase() === 'applied')) {
+              j.status = saved[j.id];
+            }
+          }
+          // Keep snapshot fresh for any user-tracked job (Applied, Interview, Not Interested, Not Available)
+          const finalSt = (j.status || '').toLowerCase();
+          if (PROTECTED_STATUSES.includes(finalSt)) {
+            snapshots[j.id] = { ...j };
+          }
         });
+        // Re-inject any protected jobs from local snapshots if missing from the incoming feed
+        Object.values(snapshots).forEach(snap => {
+          if (snap && snap.id && !existingIds.has(snap.id)) {
+            const st = (saved[snap.id] || snap.status || '').toLowerCase();
+            if (PROTECTED_STATUSES.includes(st)) {
+              snap.status = saved[snap.id] || snap.status;
+              list.push(snap);
+              existingIds.add(snap.id);
+            }
+          }
+        });
+        localStorage.setItem('job_snapshots_' + userKey, JSON.stringify(snapshots));
       } catch (e) {}
     }
 
@@ -1837,8 +1865,8 @@
       const commuteFilter = document.getElementById('commuteFilter') ? document.getElementById('commuteFilter').value : 'MAX_70MIN';
 
       // Update counters
-      const activeCount = allJobs.filter(j => !['applied', 'not interested', 'not available', 'archived', 'rejected'].includes((j.status || '').toLowerCase())).length;
-      const appliedCount = allJobs.filter(j => (j.status || '').toLowerCase() === 'applied').length;
+      const activeCount = allJobs.filter(j => !['applied', 'interview', 'not interested', 'not available', 'archived', 'rejected'].includes((j.status || '').toLowerCase())).length;
+      const appliedCount = allJobs.filter(j => ['applied', 'interview'].includes((j.status || '').toLowerCase())).length;
       const dismissedCount = allJobs.filter(j => ['not interested', 'not available', 'archived', 'rejected'].includes((j.status || '').toLowerCase())).length;
 
       document.getElementById('pillActiveCount').textContent = activeCount;
@@ -1849,43 +1877,46 @@
       let filtered = allJobs.filter(j => {
         const st = (j.status || 'New').toLowerCase();
         if (currentStatusFilter === 'ACTIVE') {
-          if (['applied', 'not interested', 'not available', 'archived', 'rejected'].includes(st)) return false;
+          if (['applied', 'interview', 'not interested', 'not available', 'archived', 'rejected'].includes(st)) return false;
         } else if (currentStatusFilter === 'NOT_INTERESTED') {
           if (!['not interested', 'not available', 'archived', 'rejected'].includes(st)) return false;
         } else if (currentStatusFilter === 'Applied') {
-          if (st !== 'applied') return false;
+          if (!['applied', 'interview'].includes(st)) return false;
         }
 
-        // English / B1-Friendly Filter (Filters out jobs requiring C1/fluent German)
-        if (onlyEnglishFriendly && !isJobEnglishB1Friendly(j)) return false;
+        // On Applied & Inactive tabs, never hide tracked applications with discovery filter pills — only apply search box!
+        if (currentStatusFilter !== 'Applied' && currentStatusFilter !== 'NOT_INTERESTED') {
+          // English / B1-Friendly Filter (Filters out jobs requiring C1/fluent German)
+          if (onlyEnglishFriendly && !isJobEnglishB1Friendly(j)) return false;
 
-        // Student-Compliant Contract Filter (Filters out 40h/week full-time positions)
-        if (onlyStudentLegal && !isJobStudentLegal(j)) return false;
+          // Student-Compliant Contract Filter (Filters out 40h/week full-time positions)
+          if (onlyStudentLegal && !isJobStudentLegal(j)) return false;
 
-        // Minimum Pay Filter (Filters out jobs paying < €16/hour)
-        if (onlyMinPay16 && !isJobMinPay16(j)) return false;
+          // Minimum Pay Filter (Filters out jobs paying < €16/hour)
+          if (onlyMinPay16 && !isJobMinPay16(j)) return false;
 
-        // Project Management & Product Focus Filter
-        if (onlyPmFocus && !isJobPmFocus(j)) return false;
+          // Project Management & Product Focus Filter
+          if (onlyPmFocus && !isJobPmFocus(j)) return false;
 
-        // Commute Filter (Max 1h 10m from Söhtstraße 16)
-        if (commuteFilter === 'MAX_70MIN') {
-          const c = getJobCommute(j);
-          if (!c.within_limit) return false;
+          // Commute Filter (Max 1h 10m from Söhtstraße 16)
+          if (commuteFilter === 'MAX_70MIN') {
+            const c = getJobCommute(j);
+            if (!c.within_limit) return false;
+          }
+
+          // Work model filter
+          if (wm === 'HYBRID_REMOTE') {
+            if (j.is_100_onsite || (j.work_model && j.work_model.includes('100% Vor Ort'))) return false;
+          } else if (wm === 'REMOTE_ONLY') {
+            if (!j.work_model || !j.work_model.includes('Remote')) return false;
+          }
+
+          // Source portal filter
+          const isInd = (j.source || '').toLowerCase() === 'indeed' || (j.job_url || '').toLowerCase().includes('indeed.com');
+          const isLk = (j.source || '').toLowerCase() === 'linkedin' || (j.job_url || '').toLowerCase().includes('linkedin.com');
+          if (src === 'INDEED' && !isInd) return false;
+          if (src === 'LINKEDIN' && !isLk) return false;
         }
-
-        // Work model filter
-        if (wm === 'HYBRID_REMOTE') {
-          if (j.is_100_onsite || (j.work_model && j.work_model.includes('100% Vor Ort'))) return false;
-        } else if (wm === 'REMOTE_ONLY') {
-          if (!j.work_model || !j.work_model.includes('Remote')) return false;
-        }
-
-        // Source portal filter
-        const isInd = (j.source || '').toLowerCase() === 'indeed' || (j.job_url || '').toLowerCase().includes('indeed.com');
-        const isLk = (j.source || '').toLowerCase() === 'linkedin' || (j.job_url || '').toLowerCase().includes('linkedin.com');
-        if (src === 'INDEED' && !isInd) return false;
-        if (src === 'LINKEDIN' && !isLk) return false;
 
         // Search text query
         if (q) {
@@ -1895,8 +1926,13 @@
         return true;
       });
 
-      // Sort
+      // Sort (on Applied tab, always pin Interview roles to the top!)
       filtered.sort((a, b) => {
+        if (currentStatusFilter === 'Applied') {
+          const aInt = (a.status || '').toLowerCase() === 'interview' ? 1 : 0;
+          const bInt = (b.status || '').toLowerCase() === 'interview' ? 1 : 0;
+          if (aInt !== bInt) return bInt - aInt;
+        }
         if (sort === 'NEWEST') {
           const da = a.days_ago !== undefined ? a.days_ago : 99;
           const db = b.days_ago !== undefined ? b.days_ago : 99;
@@ -2035,7 +2071,11 @@
                     </span>
                   ` : ''}
 
-                  ${j.status && j.status.toLowerCase() === 'applied' ? `
+                  ${j.status && j.status.toLowerCase() === 'interview' ? `
+                    <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-bold bg-indigo-100 dark:bg-indigo-950/70 text-indigo-800 dark:text-indigo-200 border border-indigo-400 dark:border-indigo-600">
+                      🎙️ Interview
+                    </span>
+                  ` : (j.status && j.status.toLowerCase() === 'applied' ? `
                     <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-50 dark:bg-emerald-950/50 text-emerald-800 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700">
                       ✅ Applied
                     </span>
@@ -2050,7 +2090,7 @@
                     <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-semibold bg-gray-100 dark:bg-[#21262d] text-gray-700 dark:text-gray-300 border border-transparent dark:border-[#30363d]">
                       ${j.status}
                     </span>
-                  ` : ''))}
+                  ` : '')))}
                 </div>
 
                 <div class="text-[11px] text-gray-500 dark:text-gray-400 mt-2 line-clamp-1">
@@ -3286,6 +3326,16 @@
         const saved = JSON.parse(localStorage.getItem('job_status_' + activeUser) || '{}');
         saved[jobId] = status;
         localStorage.setItem('job_status_' + activeUser, JSON.stringify(saved));
+
+        // Persist full job snapshot so Applied / Interview / Not Interested / Not Available jobs NEVER disappear
+        const snapshots = JSON.parse(localStorage.getItem('job_snapshots_' + activeUser) || '{}');
+        const stLow = status.toLowerCase();
+        if (PROTECTED_STATUSES.includes(stLow) && idx !== -1) {
+          snapshots[jobId] = { ...jobs[idx], status };
+        } else if (snapshots[jobId]) {
+          delete snapshots[jobId];
+        }
+        localStorage.setItem('job_snapshots_' + activeUser, JSON.stringify(snapshots));
       } catch (e) {}
 
       if (isLiveBackend) {
