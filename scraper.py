@@ -1,5 +1,6 @@
 import json
 import hashlib
+import re
 from datetime import datetime
 from pathlib import Path
 from typing import List, Dict, Any, Optional
@@ -13,13 +14,13 @@ JOBS_DB_PATH = DATA_DIR / "jobs_db.json"
 
 DEFAULT_SEARCH_QUERIES = [
     {"search_term": "Working Student Project Management", "location": "Berlin, Germany"},
-    {"search_term": "Werkstudent Projektmanagement", "location": "Berlin, Germany"},
     {"search_term": "Working Student Product Management", "location": "Berlin, Germany"},
-    {"search_term": "Werkstudent Produktmanagement", "location": "Berlin, Germany"},
+    {"search_term": "Working Student Project Manager", "location": "Berlin, Germany"},
     {"search_term": "Working Student PMO", "location": "Berlin, Germany"},
-    {"search_term": "Working Student Project Coordinator", "location": "Berlin, Germany"},
+    {"search_term": "Working Student Operations", "location": "Berlin, Germany"},
+    {"search_term": "Working Student Product Operations", "location": "Berlin, Germany"},
+    {"search_term": "Working Student Strategy Operations", "location": "Berlin, Germany"},
     {"search_term": "Working Student Business Operations", "location": "Berlin, Germany"},
-    {"search_term": "Working Student Venture Development", "location": "Berlin, Germany"},
     {"search_term": "Working Student Project Management Remote", "location": "Germany"},
 ]
 
@@ -106,6 +107,18 @@ def run_job_scrape(
                 # Skip senior/director roles immediately
                 t_low = title.lower()
                 if any(bad in t_low for bad in ["senior", "head of", "director", "vp ", "principal", "team lead", "teamleiter"]):
+                    continue
+
+                # Skip pure full-time internships (user wants part-time Working Student / Werkstudent roles only)
+                is_working_student_or_pt = any(
+                    ws in t_low for ws in ["werkstudent", "working student", "studentische", "student assistant", "teilzeit", "part-time", "part time"]
+                )
+                is_pure_internship = (
+                    bool(re.search(r"\b(intern|internship|praktikant|praktikantin|praktikum|ixp|trainee)\b", t_low))
+                    or "praktikant" in t_low
+                    or "praktikum" in t_low
+                )
+                if is_pure_internship and not is_working_student_or_pt:
                     continue
 
                 # Exclude pure IT, software developer, infrastructure, hardware, and tech support jobs

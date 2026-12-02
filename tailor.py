@@ -514,30 +514,34 @@ def estimate_job_compensation(job: Dict[str, Any]) -> Dict[str, Any]:
         except Exception:
             pass
 
-    # 3. Calculate Realistic Berlin Benchmark Estimate
-    is_enterprise = any(k in company_l for k in ["sap", "amazon", "google", "microsoft", "deloitte", "pwc", "kpmg", "mckinsey", "zalando", "check24", "universal music", "databricks", "tesla", "siemens"])
-    is_scaleup = any(k in company_l for k in ["auto1", "delivery hero", "n26", "contentful", "personio", "hellofresh", "jobbird", "tier", "flink", "trade republic", "tiktok"])
-    is_tech_ai = any(k in title_l for k in ["ai", "machine learning", "data analytics", "sql", "sap", "cloud", "software", "infrastructure", "python"]) or \
-                 (any(k in desc_l for k in ["machine learning", "sql", "redash", "tableau", "looker", "python", "full-stack"]) and not any(k in title_l for k in ["bau", "immobilien", "handwerk", "reinigung"]))
+    # 3. Calculate Realistic 2026 Berlin Benchmark Estimate
+    is_enterprise = any(k in company_l for k in ["sap", "amazon", "google", "microsoft", "deloitte", "pwc", "kpmg", "mckinsey", "zalando", "check24", "universal music", "databricks", "tesla", "siemens", "asml", "omterra", "deutsche bahn", "bosch", "allianz", "bmw", "mercedes"])
+    is_scaleup = any(k in company_l for k in ["auto1", "delivery hero", "n26", "contentful", "personio", "hellofresh", "jobbird", "tier", "flink", "trade republic", "tiktok", "upvest", "taxfix", "raisin", "holvi", "sumup", "klarna", "wolt", "getyourguide", "pliant", "enpal", "scalable", "celonis", "miro"])
+    is_tech_pm_ops = any(k in title_l for k in [
+        "project", "projekt", "product", "produkt", "pmo", "operations", "analytics", "data",
+        "business", "strategy", "venture", "fintech", "banking", "finance", "consulting",
+        "digital", "innovation", "cybersecurity", "ai", "automation", "sql", "sap", "cloud",
+        "software", "saas", "process", "transformation", "portfolio", "program", "analyst"
+    ]) or (any(k in desc_l for k in ["machine learning", "sql", "redash", "tableau", "looker", "python", "product management", "project management", "stakeholder", "fintech", "saas"]) and not any(k in title_l for k in ["bau", "immobilien", "handwerk", "reinigung", "social media", "empfang", "rezeption"]))
 
     # Role seniority:
-    # A) Working Student
-    if any(k in title_l for k in ["working student", "werkstudent", "student", "studentische", "hilfskraft"]):
+    # A) Working Student / Part-Time
+    if any(k in title_l for k in ["working student", "werkstudent", "student", "studentische", "hilfskraft", "part-time", "part time", "teilzeit"]):
         base_low = 14.50
-        base_high = 16.50
+        base_high = 16.00
         if is_enterprise:
             base_low += 3.50
             base_high += 5.50
-        elif is_scaleup or is_tech_ai:
+        elif is_scaleup or is_tech_pm_ops:
             base_low += 1.50
-            base_high += 2.50
+            base_high += 3.00
 
         low_h = round(base_low)
         high_h = round(base_high)
         monthly_low = int(low_h * 86.6)
         monthly_high = int(high_h * 86.6)
         badge = f"💰 ~€{low_h}–{high_h}/h"
-        pays_min_16 = (high_h >= 17) or (low_h >= 16) or (is_enterprise or is_scaleup or is_tech_ai)
+        pays_min_16 = (high_h >= 17) or (low_h >= 16) or (is_enterprise or is_scaleup or is_tech_pm_ops)
         return {
             "is_estimated": True,
             "badge": badge,
@@ -545,29 +549,27 @@ def estimate_job_compensation(job: Dict[str, Any]) -> Dict[str, Any]:
             "range_text": f"~€{low_h} – €{high_h} / hour (Berlin Tech Benchmark)",
             "monthly_estimate": f"~€{monthly_low} – €{monthly_high} / month (at 20h/wk)",
             "source": "Berlin Benchmark Estimate",
-            "tier": "Enterprise (+premium)" if is_enterprise else ("Tech / Scale-up" if (is_scaleup or is_tech_ai) else "Standard Berlin"),
+            "tier": "Enterprise (+premium)" if is_enterprise else ("Tech / Scale-up" if (is_scaleup or is_tech_pm_ops) else "Standard Berlin"),
             "pays_min_16": pays_min_16,
         }
 
-    # B) Intern / Praktikum
-    if any(k in title_l for k in ["intern", "praktikant", "praktikum", "internship"]):
+    # B) Intern / Praktikum (Full-time 40h/wk stipend)
+    if bool(re.search(r"\b(intern|internship|ixp)\b", title_l)) or any(k in title_l for k in ["praktikant", "praktikum"]):
         monthly_low = 1300 if not is_enterprise else 1700
         monthly_high = 1800 if not is_enterprise else 2200
-        h_low_20 = round(monthly_low / 86.67)
-        h_high_20 = round(monthly_high / 86.67)
         h_low_40 = round(monthly_low / 173.33, 1)
         h_high_40 = round(monthly_high / 173.33, 1)
-        hourly_part = f"~€{h_low_20}/h" if h_low_20 == h_high_20 else f"~€{h_low_20}–{h_high_20}/h"
-        badge = f"💰 ~€{monthly_low}–{monthly_high}/mo ({hourly_part})"
+        hourly_part = f"~€{h_low_40}–{h_high_40}/h"
+        badge = f"💰 ~€{monthly_low}–{monthly_high}/mo ({hourly_part} @ 40h)"
         return {
             "is_estimated": True,
             "badge": badge,
-            "display": f"{badge} (Internship: ~€{monthly_low}–{monthly_high}/mo)",
-            "range_text": f"{hourly_part} (at 20h/wk) · ~€{monthly_low} – €{monthly_high} / month",
-            "monthly_estimate": f"~€{monthly_low} – €{monthly_high} / month (= {hourly_part} @ 20h student | ~€{h_low_40}–{h_high_40}/h @ 40h)",
+            "display": f"{badge} (Full-Time Internship)",
+            "range_text": f"{hourly_part} (at 40h/wk) · ~€{monthly_low} – €{monthly_high} / month",
+            "monthly_estimate": f"~€{monthly_low} – €{monthly_high} / month (= {hourly_part} @ 40h full-time)",
             "source": "Berlin Benchmark Estimate",
-            "tier": "Enterprise" if is_enterprise else "Berlin Startup/Tech",
-            "pays_min_16": (h_high_20 >= 16),
+            "tier": "Enterprise Internship" if is_enterprise else "Berlin Startup Internship",
+            "pays_min_16": (h_high_40 >= 16),
         }
 
     # C) Junior / Associate
@@ -577,7 +579,7 @@ def estimate_job_compensation(job: Dict[str, Any]) -> Dict[str, Any]:
         if is_enterprise:
             annual_low += 8
             annual_high += 12
-        elif is_tech_ai:
+        elif is_tech_pm_ops:
             annual_low += 3
             annual_high += 5
         h_low_ft = round(annual_low * 1000 / 2080)
@@ -619,39 +621,40 @@ def estimate_job_compensation(job: Dict[str, Any]) -> Dict[str, Any]:
 
 def detect_employment_type(title: str, description: str = "", raw_job_type: str = "") -> Tuple[str, str, bool, int]:
     """
-    Classifies the role into student-legal employment contracts vs. full-time:
-    - WERKSTUDENT: Working student role (max 20h/wk, student visa legal, tax-advantaged) -> +18 pts
-    - INTERNSHIP: Intern / Praktikum (student compatible) -> +12 pts
-    - PART_TIME: Teilzeit / Part-time (student compatible if <= 20h) -> +10 pts
-    - FULL_TIME: Standard 40h/week Vollzeit contract (NOT legal for full-time enrolled students during semester) -> -25 pts penalty
+    Classifies the role into part-time Working Student contracts vs. full-time internships / 40h roles:
+    - WERKSTUDENT: Part-time Working Student role (max 20h/wk, student visa legal, tax-advantaged) -> +18 pts
+    - PART_TIME: Part-Time / Teilzeit (compatible with studies) -> +12 pts
+    - INTERNSHIP: Full-time Intern / Praktikum (40h/wk — user does NOT want full-time internships) -> -30 pts penalty
+    - FULL_TIME: Standard 40h/week full-time contract -> -35 pts penalty
     Returns: (code, label, is_student_legal, score_adjustment)
     """
     t = (title or "").lower()
     d = (description or "").lower()
     jt = (raw_job_type or "").lower()
 
-    # 1. Explicit Working Student (Werkstudent) in title
-    if any(k in t for k in ["werkstudent", "working student", "studentische", "student assistant", "student "]):
-        return "WERKSTUDENT", "🎓 Werkstudent (Max 20h/wk)", True, 18
-    if "werkstudent" in t or "working student" in t:
-        return "WERKSTUDENT", "🎓 Werkstudent (Max 20h/wk)", True, 18
+    # 1. Explicit Working Student (Werkstudent) in title (checked FIRST so "Praktikant/Werkstudent" dual roles are kept)
+    if any(k in t for k in ["werkstudent", "working student", "studentische", "student assistant", "student employee", "student "]):
+        return "WERKSTUDENT", "🎓 Werkstudent (20h/wk)", True, 18
 
-    # 2. Internship / Praktikum in title
-    if any(k in t for k in ["intern", "praktikant", "praktikum", "internship", "ixp"]):
-        return "INTERNSHIP", "💼 Praktikum / Internship", True, 12
-
-    # 3. Part-Time / Teilzeit
+    # 2. Explicit Part-Time / Teilzeit in title or job_type (unless clearly full-time intern only)
     if any(k in t for k in ["teilzeit", "part-time", "part time"]):
-        return "PART_TIME", "⏱️ Teilzeit (Part-Time)", True, 10
+        return "PART_TIME", "⏱️ Part-Time (≤20h/wk)", True, 12
     if any(k in jt for k in ["parttime", "part-time", "part_time"]):
-        return "PART_TIME", "⏱️ Teilzeit (Part-Time)", True, 10
+        return "PART_TIME", "⏱️ Part-Time (≤20h/wk)", True, 12
 
-    # 4. Check description for explicit 20h/week working student contract specifications
-    if any(k in d for k in ["werkstudentenvertrag", "working student contract", "bis zu 20 stunden", "bis zu 20h", "max. 20h", "20h/woche", "20 stunden/woche", "während des semesters 20"]):
-        return "WERKSTUDENT", "🎓 Werkstudent (Max 20h/wk)", True, 18
+    # 3. Check description for explicit 20h/week working student contract (only if title is NOT a pure internship)
+    is_intern_title = bool(re.search(r"\b(intern|internship|praktikant|praktikantin|praktikum|ixp|trainee)\b", t)) or any(
+        k in t for k in ["praktikant", "praktikum"]
+    )
+    if not is_intern_title and any(k in d for k in ["werkstudentenvertrag", "working student contract", "bis zu 20 stunden", "bis zu 20h", "max. 20h", "20h/woche", "20 stunden/woche", "während des semesters 20"]):
+        return "WERKSTUDENT", "🎓 Werkstudent (20h/wk)", True, 18
 
-    # 5. Full-Time / Vollzeit roles (Junior Manager, Specialist, Associate, Analyst without student qualification)
-    return "FULL_TIME", "⚠️ Vollzeit (40h/wk - Not Student-Legal)", False, -25
+    # 4. Full-Time Internship / Praktikum (40h/week — excluded from Working Student filter)
+    if is_intern_title:
+        return "INTERNSHIP", "💼 Full-Time Internship (40h)", False, -30
+
+    # 5. Full-Time roles (Junior Manager, Specialist, Associate, Analyst without student/part-time qualification)
+    return "FULL_TIME", "⚠️ Full-Time (40h/wk)", False, -35
 
 
 def score_and_classify_job(job: Dict[str, Any]) -> Dict[str, Any]:

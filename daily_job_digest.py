@@ -184,13 +184,13 @@ def run_fresh_scrape_if_requested(do_scrape: bool):
             res_g = run_job_scrape(
                 search_terms=[
                     "Working Student Project Management",
-                    "Werkstudent Projektmanagement",
                     "Working Student Product Management",
-                    "Werkstudent Produktmanagement",
+                    "Working Student Project Manager",
                     "Working Student PMO",
-                    "Working Student Project Coordinator",
+                    "Working Student Operations",
+                    "Working Student Product Operations",
+                    "Working Student Strategy Operations",
                     "Working Student Business Operations",
-                    "Working Student Venture Development",
                 ],
                 location="Berlin, Germany",
                 results_wanted=15,

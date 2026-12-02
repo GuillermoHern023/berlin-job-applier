@@ -1222,18 +1222,44 @@
 
     function isJobStudentLegal(job) {
       if (!job) return true;
-      if (typeof job.is_student_legal === 'boolean') {
-        return job.is_student_legal;
-      }
       const t = (job.title || '').toLowerCase();
       const d = (job.description || '').toLowerCase();
-      if (t.includes('werkstudent') || t.includes('working student') || t.includes('student') || t.includes('intern') || t.includes('praktik') || t.includes('teilzeit') || t.includes('part-time')) {
+      const empType = (job.employment_type || '').toUpperCase();
+
+      // Explicit Working Student or Part-Time always qualifies
+      if (empType === 'WERKSTUDENT' || empType === 'PART_TIME') return true;
+      if (t.includes('werkstudent') || t.includes('working student') || t.includes('studentische') || t.includes('student assistant') || t.includes('teilzeit') || t.includes('part-time') || t.includes('part time')) {
         return true;
+      }
+
+      // Reject pure full-time Internships (40h/wk) — user wants part-time Working Student roles only
+      if (empType === 'INTERNSHIP' || /\b(intern|internship|ixp|trainee)\b/.test(t) || t.includes('praktikant') || t.includes('praktikum')) {
+        return false;
+      }
+
+      if (typeof job.is_student_legal === 'boolean') {
+        return job.is_student_legal;
       }
       if (d.includes('werkstudentenvertrag') || d.includes('max. 20h') || d.includes('bis zu 20 stunden')) {
         return true;
       }
       return false;
+    }
+
+    function getEmploymentBadgeHtml(job, pill = false) {
+      const t = (job.title || '').toLowerCase();
+      const empType = (job.employment_type || '').toUpperCase();
+      const clsBase = pill ? 'font-semibold px-2 py-0.5 rounded-full border' : 'inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-semibold border';
+      if (isJobStudentLegal(job)) {
+        const isPartTime = empType === 'PART_TIME' || ((t.includes('teilzeit') || t.includes('part-time') || t.includes('part time')) && !t.includes('werkstudent') && !t.includes('working student'));
+        const label = isPartTime ? '⏱️ Part-Time (≤20h)' : '🎓 Werkstudent (20h)';
+        return `<span class="${clsBase} bg-indigo-50 dark:bg-indigo-950/60 text-indigo-800 dark:text-indigo-300 border-indigo-200 dark:border-indigo-800/60" title="${job.employment_label || label}">${label}</span>`;
+      }
+      const isIntern = empType === 'INTERNSHIP' || /\b(intern|internship|ixp|trainee)\b/.test(t) || t.includes('praktikant') || t.includes('praktikum');
+      if (isIntern) {
+        return `<span class="${clsBase} bg-amber-50 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 border-amber-200 dark:border-amber-800/60" title="Full-Time Internship (40h/wk)">💼 Internship (40h)</span>`;
+      }
+      return `<span class="${clsBase} bg-amber-50 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 border-amber-200 dark:border-amber-800/60" title="Full-Time (40h/wk)">⚠️ Full-Time (40h)</span>`;
     }
 
     function getJobDirectApplyUrl(job) {
@@ -1296,8 +1322,8 @@
       updateStudentFilterButton();
       renderJobs();
       showToast(onlyStudentLegal 
-        ? '🎓 Filter: Showing 100% student-compliant roles only (Werkstudent / Part-time)' 
-        : '💼 Showing all contracts (including 40h/week full-time positions)');
+        ? '🎓 Filter: Showing part-time Working Student (20h) roles only (hides full-time internships)' 
+        : '💼 Showing all contracts (including full-time internships & 40h roles)');
     }
 
     function updateStudentFilterButton() {
@@ -1306,11 +1332,11 @@
       if (onlyStudentLegal) {
         btn.className = 'px-2.5 py-1 rounded-full text-xs font-bold transition flex items-center gap-1 bg-indigo-600 text-white shadow-xs';
         btn.innerHTML = '<span>🎓 Werkstudent (20h)</span><span id="studentOnlyIcon">✓</span>';
-        btn.title = 'Active: Showing only 100% student-compliant roles (Werkstudent / Intern / Max 20h/wk)';
+        btn.title = 'Active: Showing part-time Working Student (20h/wk) roles only — excludes full-time internships & 40h jobs';
       } else {
         btn.className = 'px-2.5 py-1 rounded-full text-xs font-medium transition flex items-center gap-1 bg-gray-100 dark:bg-[#21262d] text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-[#30363d] border border-transparent dark:border-[#30363d]';
         btn.innerHTML = '<span>💼 All Contracts</span><span id="studentOnlyIcon">✕</span>';
-        btn.title = 'Inactive: Showing all jobs including 40h/week full-time roles (Click to filter)';
+        btn.title = 'Inactive: Showing all jobs including full-time internships & 40h roles (Click to filter)';
       }
     }
 
@@ -2023,15 +2049,7 @@
                     </span>
                   `}
 
-                  ${isJobStudentLegal(j) ? `
-                    <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-semibold bg-indigo-50 dark:bg-indigo-950/50 text-indigo-800 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800/60" title="${j.employment_label || 'Werkstudent (Max 20h/wk)'}">
-                      🎓 Werkstudent (20h)
-                    </span>
-                  ` : `
-                    <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-semibold bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800/60" title="${j.employment_label || 'Vollzeit (40h/wk)'}">
-                      ⚠️ Vollzeit (40h)
-                    </span>
-                  `}
+                  ${getEmploymentBadgeHtml(j, false)}
 
                   ${isIndeed ? `
                     <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-semibold bg-sky-50 dark:bg-sky-950/50 text-sky-800 dark:text-sky-300 border border-sky-200 dark:border-sky-800/60">
@@ -2311,9 +2329,7 @@
                     ${isJobEnglishB1Friendly(job) ? '🌐 English (B1 OK)' : '⚠️ C1 German'}
                   </span>
                   <span>&bull;</span>
-                  <span class="font-semibold px-2 py-0.5 rounded-full border ${isJobStudentLegal(job) ? 'text-indigo-700 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-950/60 border-indigo-200 dark:border-indigo-800/60' : 'text-amber-700 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/60 border-amber-200 dark:border-amber-800/60'}" title="${job.employment_label || (isJobStudentLegal(job) ? 'Werkstudent (Max 20h/wk)' : 'Vollzeit (40h/wk)')}">
-                    ${isJobStudentLegal(job) ? '🎓 Werkstudent (20h)' : '⚠️ Vollzeit (40h)'}
-                  </span>
+                  ${getEmploymentBadgeHtml(job, true)}
                 </div>
               </div>
             </div>
