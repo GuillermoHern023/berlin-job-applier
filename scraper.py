@@ -109,6 +109,11 @@ def run_job_scrape(
                 if any(bad in t_low for bad in ["senior", "head of", "director", "vp ", "principal", "team lead", "teamleiter"]):
                     continue
 
+                # Skip Potsdam-only roles (user wants Berlin or 100% Remote, no Potsdam commutes)
+                loc_low = loc.lower()
+                if (re.search(r"\bpotsdam\b", loc_low) or re.search(r"\bpotsdam\b", t_low)) and "berlin" not in loc_low and "remote" not in t_low:
+                    continue
+
                 # Skip pure full-time internships (user wants part-time Working Student / Werkstudent roles only)
                 is_working_student_or_pt = any(
                     ws in t_low for ws in ["werkstudent", "working student", "studentische", "student assistant", "teilzeit", "part-time", "part time"]

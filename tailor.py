@@ -359,14 +359,14 @@ def calculate_commute_from_sohtstrasse(job: Dict[str, Any]) -> Dict[str, Any]:
                 "transit_route": "Regionalbahn (>70 min)",
             }
 
-    # 4. Commutable Brandenburg locations (Potsdam, Schönefeld, Teltow)
-    if "potsdam" in loc_lower or "potsdam" in title_lower:
+    # 4. Potsdam excluded (User preference: Berlin or 100% Remote only, no commuting to Potsdam)
+    if (re.search(r"\bpotsdam\b", loc_lower) or re.search(r"\bpotsdam\b", title_lower)) and "berlin" not in loc_lower:
         return {
-            "commute_minutes": 40,
-            "within_limit": True,
-            "badge": "🚇 ~40 min (S1/S7)",
-            "summary": "Potsdam: ~40 min from Söhtstr. 16 (S1 Wannsee + S7/RB)",
-            "transit_route": "S1 -> Wannsee -> S7/RB Potsdam Hbf",
+            "commute_minutes": 50,
+            "within_limit": False,
+            "badge": "⚠️ Potsdam (Excluded)",
+            "summary": "Potsdam office excluded by user preference (Berlin & Remote only)",
+            "transit_route": "Potsdam (Excluded)",
         }
 
     if "schönefeld" in loc_lower or "schoenefeld" in loc_lower:
@@ -734,9 +734,12 @@ def score_and_classify_job(job: Dict[str, Any]) -> Dict[str, Any]:
     lang_label, lang_adj, is_b1_friendly = detect_language_requirement(title, description)
     base_score += lang_adj
 
-    # Location check
+    # Location check (Berlin or Remote preferred; Potsdam excluded unless 100% remote)
     loc_lower = location.lower()
-    if any(k in loc_lower for k in ["berlin", "remote", "potsdam"]):
+    is_potsdam_only = (bool(re.search(r"\bpotsdam\b", loc_lower)) or bool(re.search(r"\bpotsdam\b", title_lower))) and "berlin" not in loc_lower and "100% remote" not in text_lower and "fully remote" not in text_lower
+    if is_potsdam_only:
+        base_score -= 40
+    elif any(k in loc_lower for k in ["berlin", "remote"]):
         base_score += 5
 
     final_score = max(10, min(99, base_score))

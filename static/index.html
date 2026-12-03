@@ -1668,9 +1668,9 @@
         return { commute_minutes: 85, within_limit: false, badge: '⚠️ ~85 min (>1h 10m)', summary: 'Grünheide: ~85 min from Söhtstr. 16' };
       }
 
-      // 4. Commutable Brandenburg
-      if (loc.includes('potsdam') || title.includes('potsdam')) {
-        return { commute_minutes: 40, within_limit: true, badge: '🚇 ~40 min (S1/S7)', summary: 'Potsdam: ~40 min from Söhtstr. 16' };
+      // 4. Potsdam excluded (User preference: Berlin & Remote only; keep Potsdamer Platz in Berlin)
+      if ((/\bpotsdam\b/.test(loc) || /\bpotsdam\b/.test(title)) && !loc.includes('berlin')) {
+        return { commute_minutes: 50, within_limit: false, badge: '⚠️ Potsdam (Excluded)', summary: 'Potsdam excluded (Berlin & Remote only)' };
       }
       if (loc.includes('schönefeld') || loc.includes('schoenefeld')) {
         return { commute_minutes: 45, within_limit: true, badge: '🚇 ~45 min (S1/S45)', summary: 'Schönefeld: ~45 min from Söhtstr. 16' };
