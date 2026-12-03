@@ -2250,16 +2250,14 @@
           <div style="height: 28px;"></div>
           <div style="font-weight: 700; color: #111827;">${senderName}</div>
         </div>
-
-        <div style="margin-top: 24px; font-size: 11px; color: #64748b; border-top: 1px solid #e2e8f0; padding-top: 6px; font-family: Calibri, 'Segoe UI', Arial, sans-serif;">
-          ${isEnDoc ? "Enclosure: Curriculum Vitae" : "Anlagen: Lebenslauf"}
-        </div>
       `;
 
       const savedDocHtml = localStorage.getItem('job_doc_content_' + job.id);
       let activeDocHtml = defaultDocHtml;
       // Invalidate stale, oversized, or old-template cached cover letters
       if (savedDocHtml && savedDocHtml.length > 550 && savedDocHtml.length < 2100 &&
+          !savedDocHtml.includes("Enclosure: Curriculum Vitae") &&
+          !savedDocHtml.includes("Anlagen: Lebenslauf") &&
           !savedDocHtml.includes("bridge strategic planning with practical builder execution") &&
           !savedDocHtml.includes("Rückgrat jedes erfolgreichen Teams") &&
           !savedDocHtml.includes("ein reibungslos organisiertes Office bildet das Rückgrat") &&

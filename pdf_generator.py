@@ -354,13 +354,6 @@ def build_cover_letter_html(
   .signature-space {{
     height: 30px;
   }}
-  .enclosures {{
-    margin-top: 22px;
-    font-size: 8.8pt;
-    color: #64748b;
-    border-top: 1px solid #e2e8f0;
-    padding-top: 6px;
-  }}
 </style>
 </head>
 <body>
@@ -393,10 +386,6 @@ def build_cover_letter_html(
     <p>Sincerely,</p>
     <div class="signature-space"></div>
     <p><strong>{p["short_name"]}</strong></p>
-  </div>
-
-  <div class="enclosures">
-    Enclosure: Curriculum Vitae
   </div>
 </body>
 </html>
