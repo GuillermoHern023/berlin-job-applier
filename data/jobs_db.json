@@ -52,9 +52,9 @@
     },
     "direct_apply_url": null,
     "days_ago": 0,
-    "posted_ago": "🔥 5 hours ago (2026-12-04)",
-    "applicants_num": 56,
-    "applicants_text": "🟡 56 applicants",
+    "posted_ago": "🔥 Today (2026-12-04)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Hybrid (Home Office)",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -181,10 +181,10 @@
       "customer experience"
     ],
     "why_fits": "Strong Business & Data Operations fit. Matches keywords: initiative, erp, operations, customer experience.",
-    "days_ago": 14,
-    "posted_ago": "2 weeks ago (2026-11-18)",
-    "applicants_num": 168,
-    "applicants_text": "🔴 168 applicants",
+    "days_ago": 16,
+    "posted_ago": "16 days ago (2026-11-18)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -369,10 +369,10 @@
       "pays_min_16": true
     },
     "direct_apply_url": null,
-    "days_ago": 7,
-    "posted_ago": "1 week ago (2026-11-24)",
-    "applicants_num": 150,
-    "applicants_text": "🔴 119 applicants",
+    "days_ago": 10,
+    "posted_ago": "10 days ago (2026-11-24)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -443,10 +443,10 @@
       "pays_min_16": true
     },
     "direct_apply_url": null,
-    "days_ago": 6,
-    "posted_ago": "6 days ago (2026-11-27)",
-    "applicants_num": 51,
-    "applicants_text": "🟡 51 applicants",
+    "days_ago": 7,
+    "posted_ago": "7 days ago (2026-11-27)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -595,9 +595,9 @@
     },
     "direct_apply_url": null,
     "days_ago": 1,
-    "posted_ago": "🔥 1 day ago (2026-12-03)",
-    "applicants_num": 49,
-    "applicants_text": "🟡 49 applicants",
+    "posted_ago": "🔥 Yesterday (2026-12-03)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -651,10 +651,10 @@
       "erp"
     ],
     "why_fits": "Strong Product Management fit. Matches keywords: stakeholder, milestone, coordination, initiative, product management, product owner.",
-    "days_ago": 7,
-    "posted_ago": "1 week ago (2026-11-20)",
-    "applicants_num": 86,
-    "applicants_text": "🟡 86 applicants",
+    "days_ago": 14,
+    "posted_ago": "14 days ago (2026-11-20)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -835,7 +835,7 @@
     },
     "direct_apply_url": null,
     "days_ago": 0,
-    "posted_ago": "🔥 2 minutes ago (2026-12-04)",
+    "posted_ago": "🔥 Today (2026-12-04)",
     "applicants_num": 999,
     "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
@@ -910,7 +910,7 @@
     },
     "direct_apply_url": null,
     "days_ago": 0,
-    "posted_ago": "🔥 3 hours ago (2026-12-04)",
+    "posted_ago": "🔥 Today (2026-12-04)",
     "applicants_num": 999,
     "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
@@ -1202,6 +1202,90 @@
         "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I partnered closely with product managers and engineers to scope features, define user requirements, and roll out production web tools and AI knowledge bases across 9 European markets.",
         "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
         "What particularly excites me about Siemens is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Werkstudent (w/m/d) Produktmanagement Wayside Signals role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
+    "id": "68e8c8e286",
+    "title": "Studentische Aushilfe - Working Student (m/f/d) - Project Management (20h)",
+    "company": "Edelman",
+    "location": "Berlin, BE, Germany",
+    "job_url": "https://djeholdings.wd5.myworkdayjobs.com/en-US/edelman-careers-E200/job/Berlin-Germany/Studentische-Aushilfe---Working-Student--m-f-d----Project-Management--20h-_JR103968",
+    "source": "Indeed",
+    "date_posted": "2026-12-04",
+    "date_found": "2026-12-04 22:32",
+    "salary": "",
+    "description": "Edelman is a voice synonymous with trust, reimagining a future where the currency of communication is action. Our culture thrives on three promises: boldness is possibility, empathy is progress, and curiosity is momentum.\n\nAt Edelman, we understand diversity, equity, inclusion and belonging (DEIB) transform our colleagues, our company, our clients, and our communities. We are in relentless pursuit of an equitable and inspiring workplace that is respectful of all, reflects and represents the world in which we live, and fosters trust, collaboration and belonging.\n\n**Wir bei Edelman sind die Trust Maker.**\n\n  \n\nWir sind eine globale, inhabergeführte Kommunikationsagentur, die Vertrauen zwischen Menschen, Marken, Unternehmen und Organisationen auf- und ausbaut. Unsere 6.000 Mitarbeitenden in mehr als 60 Niederlassungen entwickeln Kommunikationsstrategien, die unseren Kund:innen das Vertrauen ihrer Stakeholder geben und sie in die Lage versetzen, mit Überzeugung zu führen und zu handeln.\n\n  \n\nUm diese Vision auf den Markt zu bringen, sucht Edelman zum nächstmöglichen Zeitpunkt vorzugsweise an unseren Standorten in Berlin, Hamburg und Köln eine **studentische Aushilfe (m/w/d) Project Management** für max. 20 Stunden pro Woche.\n\n  \n\n**Was auf Dich zukommt:**\n\n  \n\n* Du unterstützt als Teil eines festen internationalen Kundenteams bei der Strukturierung und Abwicklung unserer Projekte. Du übernimmst nach und nach eigene (Teil-)Projekte und arbeitest, je nach deinen Fähigkeiten, immer eigenständiger\n\n* Du hast eine Leidenschaft für das Projektmanagement und dadurch eine große Affinität zu Prozessstrukturen. Dabei setzt du Task Planner in Teams auf, koordinierst projektbezogene Tätigkeiten (Grafik, Redaktion, Übersetzung etc.) und unterstützt auch bei der Steuerung komplexer, integrierter Kampagnen (Social Media, Media Relations, Print etc.) und stellst den reibungslosen Projektablauf sicher\n\n* Du erstellst Projektpläne in Teams und Smartsheet und übernimmst die Koordination mit internen und externen Stakeholdern\n\n* Du unterstützt beim Projekt-Controlling, bei der Ressourcenplanung sowie bei Reportings und übernimmst allgemeine administrative Aufgaben\n\n* Du erhältst spannende Einblicke in die Arbeit einer globalen Kommunikationsagentur und arbeitest mit internationalen Teams sowie unterschiedlichen Disziplinen zusammen.\n\nDu lernst moderne Projektmanagement-Methoden und digitale Tools kennen und erhältst Einblicke in den Einsatz von KI im Projektmanagement.  \n\n  \n\n**Was Du mitbringst:**\n\n* Du bist eingeschriebene/r Student/in im Bereich BWL, Kommunikation, Medien-, Wirtschaftswissenschaft o.ä.\n\n* Dir hilft deine Fähigkeit zu strategischem und konzeptionellem Denken viele Fäden gleichzeitig in der Hand zu behalten ohne den Überblick zu verlieren\n\n* Du verfügst durch deine bereits erlangten Erfahrungen über ein betriebswirtschaftliches Verständnis.\n\n* Du behältst deine gute Laune auch bei Routineaufgaben und bist ein Organisationtalent\n\n* Du beherrschst den sicheren Umgang mit MS Office Programmen und bringst idealerweise erste Erfahrungen im Bereich Projektmanagement mit\n\nDu hast sehr gute Deutsch- sowie Englischkenntnisse in Wort und Schrift (mind. B2)  \n\n  \n\n**Was wir Dir bieten:**\n\n* Individuelle Betreuung und fachliche Weiterentwicklung durch ein erfahrenes Project Management Team.\n\n* Die Möglichkeit, früh Verantwortung zu übernehmen und praktische Erfahrungen auf namhaften internationalen Kunden zu sammeln.\n\nFlexible Arbeitszeiten, die sich mit Deinem Studium vereinbaren lassen.  \n\n  \n  \n\n**//**\n\n  \n\n**At Edelman, we are the Trust Makers.**\n\n  \n\nWe are a global, independent communications agency that builds and strengthens trust between people, brands, companies and organizations. Our 6,000 employees across more than 60 offices develop communications strategies that help our clients earn the trust of their stakeholders and empower them to lead and act with confidence.\n\n  \n\nTo bring this vision to life, Edelman is looking for a **Working Student (m/f/d) in Project Management** to join us as soon as possible, preferably at our Berlin, Hamburg or Cologne offices, for up to 20 hours per week.\n\n  \n\n**What you can expect:**\n\n  \n\n* You will support the planning and delivery of projects as part of a dedicated international client team. You will gradually take ownership of your own projects or workstreams and work increasingly independently as your skills develop.\n* You have a passion for project management and an interest in structured processes. You will set up task planners in Teams, coordinate project-related activities (design, copywriting, translation, etc.) and support the management of complex, integrated campaigns (social media, media relations, print, etc.), ensuring smooth project delivery.\n\n* You will create project plans in Teams and Smartsheet and coordinate with internal and external stakeholders.\n\n* You will support project financial management, resource planning and reporting, as well as general administrative tasks.\n\n* You will gain valuable insights into the workings of a global communications agency and collaborate with international teams across different disciplines.\n\nYou will learn about modern project management methods and digital tools and gain insights into the use of AI in project management.  \n\n  \n\n**What you bring:**\n\n* You are currently enrolled in a degree program in business administration, communications, media studies, economics or a related field.\n\n* Your ability to think strategically and conceptually helps you manage multiple tasks without losing sight of the bigger picture.\n\n* You have developed a good understanding of business and commercial principles through your previous experience.\n\n* You maintain a positive attitude even when handling routine tasks and have strong organizational skills.\n\n* You are proficient in Microsoft Office and ideally have some initial experience in project management.\n\nYou have very good written and spoken German and English skills (minimum B2 level).  \n\n  \n\n**What we offer:**\n\n* Individual guidance and professional development through an experienced Project Management team.\n\n* The opportunity to take on responsibility early and gain hands-on experience working with high-profile international clients.\n\nFlexible working hours that fit around your studies.  \n\n  \n\nWe are dedicated to building a diverse, inclusive, and authentic workplace, so if you’re excited about this role but your experience doesn’t perfectly align with every qualification, we encourage you to apply anyway. You may be just the right candidate for this or other roles.",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "project_management",
+    "category_label": "Project Management",
+    "match_score": 70,
+    "language_req": "Requires C1/Fluent German (B1 Risk)",
+    "is_english_friendly": false,
+    "employment_type": "WERKSTUDENT",
+    "employment_label": "🎓 Werkstudent (20h/wk)",
+    "is_student_legal": true,
+    "pays_min_16": true,
+    "benefits": [
+      {
+        "category": "flexibility",
+        "icon": "⏰",
+        "label": "Flexible Working Hours"
+      }
+    ],
+    "extracted_pay": "💰 ~€16–19/h (~€1385–€1645/mo)",
+    "matched_keywords": [
+      "project management",
+      "projektmanagement",
+      "project delivery",
+      "stakeholder",
+      "reporting"
+    ],
+    "why_fits": "Strong Project Management fit. Matches keywords: project management, projektmanagement, project delivery, stakeholder, reporting.",
+    "commute": {
+      "commute_minutes": 25,
+      "within_limit": true,
+      "badge": "🚇 ~25 min (S1)",
+      "summary": "Central Berlin: ~25 min from Söhtstr. 16 via S1 direct",
+      "transit_route": "S1 Lichterfelde West -> Berlin City (~25 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€16–19/h",
+      "display": "💰 ~€16–19/h (~€1385–€1645/mo)",
+      "range_text": "~€16 – €19 / hour (Berlin Tech Benchmark)",
+      "monthly_estimate": "~€1385 – €1645 / month (at 20h/wk)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Tech / Scale-up",
+      "pays_min_16": true
+    },
+    "direct_apply_url": "https://djeholdings.wd5.myworkdayjobs.com/en-US/edelman-careers-E200/job/Berlin-Germany/Studentische-Aushilfe---Working-Student--m-f-d----Project-Management--20h-_JR103968",
+    "days_ago": 0,
+    "posted_ago": "🔥 Today (2026-12-04)",
+    "applicants_num": 999,
+    "applicants_text": "Direct Portal (No counter)",
+    "work_model": "Flexibles Office",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Studentische Aushilfe - Working Student (m/f/d) - Project Management (20h) role at Edelman. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I coordinated multi-market project milestones and cross-functional sprints across 9 countries, partnered with PMs to track delivery KPIs using SQL (Redash) dashboards, and standardized project documentation and rollout workflows.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about Edelman is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Studentische Aushilfe - Working Student (m/f/d) - Project Management (20h) role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
       ]
     }
   },
@@ -1618,8 +1702,8 @@
       "pays_min_16": true
     },
     "direct_apply_url": null,
-    "days_ago": 8,
-    "posted_ago": "8 days ago (2026-11-26)",
+    "days_ago": 7,
+    "posted_ago": "1 week ago (2026-11-26)",
     "applicants_num": 999,
     "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
@@ -4523,6 +4607,78 @@
     }
   },
   {
+    "id": "9275d4bcb1",
+    "title": "Working Student Technical Asset Management",
+    "company": "Home & Co",
+    "location": "Berlin, Berlin, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4496142353",
+    "source": "Linkedin",
+    "date_posted": "2026-12-04",
+    "date_found": "2026-12-04 22:32",
+    "salary": "",
+    "description": "",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "project_management",
+    "category_label": "Project Management",
+    "match_score": 50,
+    "language_req": "English Title (Pending Full Text)",
+    "is_english_friendly": true,
+    "employment_type": "WERKSTUDENT",
+    "employment_label": "🎓 Werkstudent (20h/wk)",
+    "is_student_legal": true,
+    "pays_min_16": false,
+    "benefits": [],
+    "extracted_pay": "💰 ~€14–16/h (~€1212–€1385/mo)",
+    "matched_keywords": [],
+    "why_fits": "Strong Project Management fit. Matches keywords: Product team, SQL (Redash), quantitative analysis, AI evaluation tools.",
+    "commute": {
+      "commute_minutes": 25,
+      "within_limit": true,
+      "badge": "🚇 ~25 min (S1)",
+      "summary": "Central Berlin: ~25 min from Söhtstr. 16 via S1 direct",
+      "transit_route": "S1 Lichterfelde West -> Berlin City (~25 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€14–16/h",
+      "display": "💰 ~€14–16/h (~€1212–€1385/mo)",
+      "range_text": "~€14 – €16 / hour (Berlin Tech Benchmark)",
+      "monthly_estimate": "~€1212 – €1385 / month (at 20h/wk)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Standard Berlin",
+      "pays_min_16": false
+    },
+    "direct_apply_url": null,
+    "days_ago": 0,
+    "posted_ago": "🔥 Today (2026-12-04)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
+    "work_model": "Flexibles Office",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Working Student Technical Asset Management role at Home & Co. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I coordinated multi-market project milestones and cross-functional sprints across 9 countries, partnered with PMs to track delivery KPIs using SQL (Redash) dashboards, and standardized project documentation and rollout workflows.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about Home & Co is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Working Student Technical Asset Management role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
     "id": "98b2bfda09",
     "title": "Werkstudent*in Technical Customer Success - AI Products (m/w/d/x)",
     "company": "T-Systems International",
@@ -6427,6 +6583,80 @@
     }
   },
   {
+    "id": "3a1b74b6fe",
+    "title": "Werkstudent (w/m/d) Operational Excellence - Fabrikplanung & Simulation",
+    "company": "Omterra",
+    "location": "Berlin, Berlin, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4497531008",
+    "source": "Linkedin",
+    "date_posted": "2026-12-04",
+    "date_found": "2026-12-04 22:32",
+    "salary": "",
+    "description": "",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "cx_operations",
+    "category_label": "Business & Data Operations",
+    "match_score": 44,
+    "language_req": "Requires German (Title in German / No Desc)",
+    "is_english_friendly": false,
+    "employment_type": "WERKSTUDENT",
+    "employment_label": "🎓 Werkstudent (20h/wk)",
+    "is_student_legal": true,
+    "pays_min_16": true,
+    "benefits": [],
+    "extracted_pay": "💰 ~€18–22/h (~€1558–€1905/mo)",
+    "matched_keywords": [
+      "operational excellence"
+    ],
+    "why_fits": "Strong Business & Data Operations fit. Matches keywords: operational excellence.",
+    "commute": {
+      "commute_minutes": 25,
+      "within_limit": true,
+      "badge": "🚇 ~25 min (S1)",
+      "summary": "Central Berlin: ~25 min from Söhtstr. 16 via S1 direct",
+      "transit_route": "S1 Lichterfelde West -> Berlin City (~25 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€18–22/h",
+      "display": "💰 ~€18–22/h (~€1558–€1905/mo)",
+      "range_text": "~€18 – €22 / hour (Berlin Tech Benchmark)",
+      "monthly_estimate": "~€1558 – €1905 / month (at 20h/wk)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Enterprise (+premium)",
+      "pays_min_16": true
+    },
+    "direct_apply_url": null,
+    "days_ago": 0,
+    "posted_ago": "🔥 Today (2026-12-04)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
+    "work_model": "Flexibles Office",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Werkstudent (w/m/d) Operational Excellence - Fabrikplanung & Simulation role at Omterra. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I built a centralized Google Reviews & Trustpilot web portal with template-based smart reply suggestions and a one-click approval workflow, automated customer feedback classification across hundreds of European branch locations, and developed automated Price-Lead Offer Email workflows via REST APIs.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about Omterra is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Werkstudent (w/m/d) Operational Excellence - Fabrikplanung & Simulation role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
     "id": "c76b0fba28",
     "title": "Werkstudent (w/m/d) Real Estate Management",
     "company": "Siemens",
@@ -7897,6 +8127,180 @@
         "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I coordinated multi-market project milestones and cross-functional sprints across 9 countries, partnered with PMs to track delivery KPIs using SQL (Redash) dashboards, and standardized project documentation and rollout workflows.",
         "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
         "What particularly excites me about Siemens is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Werkstudent (w/m/d) Business Strategy role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
+    "id": "d828b3489a",
+    "title": "Working Student Social Media DACH (w/m/d)",
+    "company": "Koro",
+    "location": "Berlin, BE, Germany",
+    "job_url": "https://jobs.ashbyhq.com/koro/d1386abc-9d0b-47c9-b43a-c6cbdfc5e82f?utm_source=L4w9VRNOJO",
+    "source": "Indeed",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-04 22:32",
+    "salary": "15.0-17.0 EUR (hourly",
+    "description": "Als *Working Student Social Media DACH (w/m/d)* bei KoRo bist du die tägliche Stimme unserer Community und gestaltest mit kreativem Content unseren Auftritt in der DACH-Region aktiv mit.\n\n**Woran du arbeitest:**\n=======================\n\n* **Community Management:** Du betreust unsere DACH-Social-Media-Kanäle, beantwortest Kommentare sowie Direktnachrichten im Einklang mit unseren Brand Guidelines und leitest komplexe Anfragen gezielt weiter.\n* **Video Editing & Postproduktion:** Du schneidest und finalisierst aufgezeichnetes Videomaterial mit Tools wie CapCut für die Veröffentlichung auf unseren Plattformen.\n* **Content-Produktion:** Du erstellst und formatierst visuelle sowie auditive Assets (Foto, Audio, Video) mithilfe von Tools wie Canva und CapCut für unseren Online-Auftritt.\n* **Trend-Recherche & Ideation:** Du beobachtest aktuelle Social-Media-Trends und pitchst kreative Konzepte für neue, informative Content-Formate an das Team.\n* **Kampagnen- & Shoot-Support:** Du unterstützt bei DACH-Social-Media-Kampagnen, begleitest Produkt-Shoots vor Ort und übernimmst gezielte Recherche-Aufgaben.\n\n**Was du mitbringst:**\n======================\n\n* Laufendes Studium im Bereich Marketing, Kommunikation, Medienwissenschaften oder einer ähnlichen Fachrichtung\n* Social-Media-Affinität sowie ein gutes Gespür für aktuelle Plattform-Trends, Formate und Tonalitäten im DACH-Raum – Freude daran, ab und zu auch selbst vor der Kamera zu stehen, ist ein Plus\n* Idealerweise erste Erfahrungen in der Content-Erstellung und Videobearbeitung (Kenntnisse in Tools wie Canva und CapCut sind ein klarer Vorteil)\n* Kommunikationsstärke im Austausch mit der Community sowie eine zuverlässige und strukturierte Arbeitsweise\n* Idealerweise fließende Deutschkenntnisse sowie gute Englischkenntnisse für die interne Teamkommunikation\n* Wohnsitz in Berlin oder Umgebung, um regelmäßig bei Produkt-Shoots und im Office dabei zu sein\n\n**Was wir dir bieten:**\n=======================\n\n* **Smart Working & Flexibility:** Hybrides Arbeiten & flexible Arbeitszeiten, die sich perfekt an deinen Vorlesungsplan oder deine Prüfungsphase anpassen lassen. Bei uns gibt es kein Kaffeekochen oder Kopieren – wir vertrauen auf deine Eigenverantwortung von Tag eins an.\n* **Growth & Onboarding:** Du bist vollwertiges Teammitglied! Mit deinen Ideen kannst du die Zukunft des Lebensmittelhandels in einem stark wachsenden Scale Up’s aktiv mitgestalten. Du erhältst ein strukturiertes Onboarding sowie dein eigenes MacBook für die Zeit bei uns.\n* **KoRo Life & Extras:** Finde den Weg (zurück) ins Gym dank unserer Fitness-Kooperationen wie Urban Sports Club oder FitX. Außerdem profitierst du von 20 % Discount in unserem KoRo-Online-Shop sowie exklusiven Vergünstigungen bei Partnerunternehmen. Im Office warten natürlich unsere Free Snacks und Barista-Kaffee auf dich!\n* **Shared Moments:** Regelmäßige Team-Events und Company Parties, um unsere Meilensteine und Erfolge gemeinsam zu feiern.\n* **Compensation:** 15,00 € pro Stunde im Bachelorstudium und 17,00 € pro Stunde im Master oder mit abgeschlossener Ausbildung.\n\n**Wir suchen Menschen, die unsere Werte teilen**\n================================================\n\nBei uns geht es nicht nur um das *Was*, sondern vor allem um das *Wie*. Du passt perfekt zu uns, wenn du folgendes Mindset mitbringst:\n\n* **Du übernimmst Ownership.** Du wartest nicht auf detaillierte Step-by-Step-Anweisungen. Wenn du Möglichkeiten siehst zu unterstützen, etwas zu verbessern oder zu lernen, bringst du dich aktiv ein und stellst Fragen. Du nimmst Feedback an und entwickelst dich weiter.\n* **Du fühlst dich im Wandel zuhause.** In einem schnellen Umfeld können sich Prioritäten schnell ändern – du siehst das als Teil des Learnings, nicht als Blocker. Du passt dich schnell an und bleibst flexibel.\n* **Du baust auf, statt zu warten.** Wenn etwas fehlt oder noch nicht rund ist, hilfst du dabei, eine pragmatische Lösung zu finden. Du entwickelst Ideen kontinuierlich weiter und setzt auf Learning by Doing statt auf Perfektion zu warten.\n* **Du denkst in Impact.** Du suchst das “Warum” hinter Aufgaben und Entscheidungen und bringst deine Perspektive ein.\n* **Du bist ein echter Teamplayer.** Du arbeitest gut im Team, kommunizierst offen und trägst zu einer positiven Teamdynamik bei. Du bist neugierig, respektvoll und offen für Feedback, lernst aktiv von anderen und bringst gleichzeitig deine eigenen Ideen ein.\n\n***Own it – Move fast – Build it – Create impact – Lift others***\n\n**Sounds good?**\n================\n\nDann freuen wir uns darauf, von dir zu hören! Schick uns deinen **Lebenslauf** und lass uns wissen, wer du bist, was dich antreibt und warum du Teil von KoRo werden möchtest.\n\n**Das KoRo Team ist genauso vielfältig wie unsere Product Range!** Und genau diese Diversity möchten wir gemeinsam mit unserem nut-loving Team weiter wachsen lassen. Deshalb sind bei uns alle Bewerber willkommen – unabhängig von Geschlecht, Nationalität, ethnischer oder sozialer Herkunft, Religion oder Weltanschauung, Behinderung, Alter, sexueller Orientierung oder Identität.\n\nLust, bei KoRo durchzustarten? **Wir freuen uns auf deine Bewerbung!**",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "project_management",
+    "category_label": "Project Management",
+    "match_score": 40,
+    "language_req": "Requires C1/Fluent German (B1 Risk)",
+    "is_english_friendly": false,
+    "employment_type": "WERKSTUDENT",
+    "employment_label": "🎓 Werkstudent (20h/wk)",
+    "is_student_legal": true,
+    "pays_min_16": true,
+    "benefits": [
+      {
+        "category": "remote",
+        "icon": "🏠",
+        "label": "Home Office / Hybrid"
+      },
+      {
+        "category": "flexibility",
+        "icon": "⏰",
+        "label": "Flexible Working Hours"
+      },
+      {
+        "category": "hardware",
+        "icon": "💻",
+        "label": "MacBook / Tech Equipment"
+      },
+      {
+        "category": "wellness",
+        "icon": "🏋️",
+        "label": "Urban Sports Club / Wellpass"
+      },
+      {
+        "category": "food",
+        "icon": "🍕",
+        "label": "Free Drinks, Coffee & Snacks"
+      },
+      {
+        "category": "discounts",
+        "icon": "🛍️",
+        "label": "Corporate Benefits & Discounts"
+      }
+    ],
+    "extracted_pay": "💰 €15–17/h (Listed)",
+    "matched_keywords": [],
+    "why_fits": "Strong Project Management fit. Matches keywords: Product team, SQL (Redash), quantitative analysis, AI evaluation tools.",
+    "commute": {
+      "commute_minutes": 22,
+      "within_limit": true,
+      "badge": "🚇 ~22 min (S1 Direct)",
+      "summary": "Estimated transit: ~22 min from Söhtstr. 16 via BVG/S-Bahn",
+      "transit_route": "S1 Lichterfelde West -> BVG (~22 min)"
+    },
+    "compensation": {
+      "is_estimated": false,
+      "badge": "💰 €15–17/h",
+      "display": "💰 €15–17/h (Listed)",
+      "range_text": "€15.00 – €17.00 / hour",
+      "monthly_estimate": "~€1.299 – €1.472/mo (20h)",
+      "source": "Employer Listed",
+      "pays_min_16": true
+    },
+    "direct_apply_url": "https://jobs.ashbyhq.com/koro/d1386abc-9d0b-47c9-b43a-c6cbdfc5e82f?utm_source=L4w9VRNOJO",
+    "days_ago": 1,
+    "posted_ago": "🔥 1 day ago (2026-12-03)",
+    "applicants_num": 999,
+    "applicants_text": "Direct Portal (No counter)",
+    "work_model": "Hybrid (Home Office)",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Engineered an automated <strong>Contract Amendment &amp; Document Generation Tool</strong> combining digital forms and dynamic PDF generation scripts, end-to-end automating contract processing and status tracking at scale.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Working Student Social Media DACH (w/m/d) role at Koro. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I coordinated multi-market project milestones and cross-functional sprints across 9 countries, partnered with PMs to track delivery KPIs using SQL (Redash) dashboards, and standardized project documentation and rollout workflows.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about Koro is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Working Student Social Media DACH (w/m/d) role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
+    "id": "2c34640196",
+    "title": "Werkstudent New Business (all genders)",
+    "company": "DYMATRIX",
+    "location": "Berlin, Berlin, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4495789741",
+    "source": "Linkedin",
+    "date_posted": "2026-12-04",
+    "date_found": "2026-12-04 22:33",
+    "salary": "",
+    "description": "Allgemein: Wir bauen unseren Vertrieb gerade neu auf: neues Team, neue Prozesse, große Ambitionen. Damit das funktioniert, braucht es ein CRM, auf das sich alle verlassen können, und Zahlen, mit denen wir steuern. Genau das gestaltest du mit. Du arbeitest direkt mit unserem Sales-Team und dem CRO zusammen. Du siehst von Anfang an, wie B2B-Software-Vertrieb wirklich funktioniert, und deine Arbeit hat sichtbare Wirkung. Deine Aufgaben: Du gestaltest unser CRM mit: Pipeline-Stufen, Felder, Ansichten und Reports, die das Team wirklich nutzt Du baust Dashboards, die zeigen, wo wir stehen. Damit steuern wir Pipeline und Vertriebsaktivitäten Du sorgst für saubere Daten (Dubletten, Vollständigkeit, Aktualität), damit Forecasts belastbar sind Du bereitest Leadlisten auf und importierst sie, DSGVO-konform Du dokumentierst Prozesse und bist Ansprechpartner:in im Team, wenn es um das CRM geht Du bringst eigene Ideen ein, wie wir smarter arbeiten können. Wir setzen sie um. Das bringst du idealerweise mit: Du bist eingeschrieben, z. B. in BWL, Wirtschaftsinformatik, Marketing oder einem ähnlichen Fach Du hast Spaß an Daten, Struktur und daran, Dinge besser zu machen Du bist sicher in Excel oder Google Sheets. CRM-Erfahrung oder erste SQL-Kenntnisse sind ein Plus, aber kein Muss Du arbeitest selbstständig und sagst Bescheid, wenn etwas unklar ist Du sprichst gut Deutsch und gut Englisch Über uns In der DYMATRIX-Gruppe entwickeln wir mit Leidenschaft innovative Softwarelösungen für datengetriebene, KI-gestützte Customer Experiences. Unsere SaaS-Plattform ermöglicht es Unternehmen, ihre Kontakte automatisiert und personalisiert über alle Kanäle hinweg anzusprechen. Doch wir liefern nicht nur die Technologie – unsere Expert:innen begleiten Kunden von Strategie und Implementierung bis hin zum laufenden Betrieb. Etwa 600 namhafte Unternehmen aus der DACH-Region, vom Mittelstand bis zum DAX-Konzern, aus Branchen wie Handel, Medien, Banken und Versicherungen vertrauen auf uns. Damit das gelingt, brauchen wir ein starkes Team – wir brauchen Dich!",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "project_management",
+    "category_label": "Project Management",
+    "match_score": 40,
+    "language_req": "Requires German (Title in German / No Desc)",
+    "is_english_friendly": false,
+    "employment_type": "WERKSTUDENT",
+    "employment_label": "🎓 Werkstudent (20h/wk)",
+    "is_student_legal": true,
+    "pays_min_16": true,
+    "benefits": [],
+    "extracted_pay": "💰 ~€16–19/h (~€1385–€1645/mo)",
+    "matched_keywords": [],
+    "why_fits": "Strong Project Management fit. Matches keywords: Product team, SQL (Redash), quantitative analysis, AI evaluation tools.",
+    "commute": {
+      "commute_minutes": 22,
+      "within_limit": true,
+      "badge": "🚇 ~22 min (S1 Direct)",
+      "summary": "Estimated transit: ~22 min from Söhtstr. 16 via BVG/S-Bahn",
+      "transit_route": "S1 Lichterfelde West -> BVG (~22 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€16–19/h",
+      "display": "💰 ~€16–19/h (~€1385–€1645/mo)",
+      "range_text": "~€16 – €19 / hour (Berlin Tech Benchmark)",
+      "monthly_estimate": "~€1385 – €1645 / month (at 20h/wk)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Tech / Scale-up",
+      "pays_min_16": true
+    },
+    "direct_apply_url": null,
+    "days_ago": 0,
+    "posted_ago": "🔥 Today (2026-12-04)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
+    "work_model": "Flexibles Office",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Werkstudent New Business (all genders) role at DYMATRIX. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I built a centralized Google Reviews & Trustpilot web portal with template-based smart reply suggestions and a one-click approval workflow, automated customer feedback classification across hundreds of European branch locations, and developed automated Price-Lead Offer Email workflows via REST APIs.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about DYMATRIX is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Werkstudent New Business (all genders) role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
       ]
     }
   },
@@ -14407,6 +14811,78 @@
         "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I built a centralized Google Reviews & Trustpilot web portal with template-based smart reply suggestions and a one-click approval workflow, automated customer feedback classification across hundreds of European branch locations, and developed automated Price-Lead Offer Email workflows via REST APIs.",
         "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
         "What particularly excites me about Breggs is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Kitchen Employee (m/w/d) role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
+    "id": "a844424bce",
+    "title": "Werkstudent (m/w/d) im Bereich Kontraktlogistik - Value Added Services",
+    "company": "DACHSER",
+    "location": "Schönefeld, Brandenburg, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4495487440",
+    "source": "Linkedin",
+    "date_posted": "2026-12-03",
+    "date_found": "2026-12-04 22:32",
+    "salary": "",
+    "description": "",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "project_management",
+    "category_label": "Project Management",
+    "match_score": 10,
+    "language_req": "Requires German (Title in German / No Desc)",
+    "is_english_friendly": false,
+    "employment_type": "WERKSTUDENT",
+    "employment_label": "🎓 Werkstudent (20h/wk)",
+    "is_student_legal": true,
+    "pays_min_16": false,
+    "benefits": [],
+    "extracted_pay": "💰 ~€14–16/h (~€1212–€1385/mo)",
+    "matched_keywords": [],
+    "why_fits": "Strong Project Management fit. Matches keywords: Product team, SQL (Redash), quantitative analysis, AI evaluation tools.",
+    "commute": {
+      "commute_minutes": 45,
+      "within_limit": true,
+      "badge": "🚇 ~45 min (S1/S45)",
+      "summary": "Schönefeld: ~45 min from Söhtstr. 16 (S1 Südkreuz + S45)",
+      "transit_route": "S1 -> Südkreuz -> S45 Schönefeld"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€14–16/h",
+      "display": "💰 ~€14–16/h (~€1212–€1385/mo)",
+      "range_text": "~€14 – €16 / hour (Berlin Tech Benchmark)",
+      "monthly_estimate": "~€1212 – €1385 / month (at 20h/wk)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Standard Berlin",
+      "pays_min_16": false
+    },
+    "direct_apply_url": null,
+    "days_ago": 1,
+    "posted_ago": "🔥 1 day ago (2026-12-03)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
+    "work_model": "Flexibles Office",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Werkstudent (m/w/d) im Bereich Kontraktlogistik - Value Added Services role at DACHSER. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I coordinated multi-market project milestones and cross-functional sprints across 9 countries, partnered with PMs to track delivery KPIs using SQL (Redash) dashboards, and standardized project documentation and rollout workflows.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about DACHSER is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Werkstudent (m/w/d) im Bereich Kontraktlogistik - Value Added Services role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
       ]
     }
   }
