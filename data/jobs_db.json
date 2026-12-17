@@ -618,10 +618,10 @@
       "customer experience"
     ],
     "why_fits": "Strong Business & Data Operations fit. Matches keywords: initiative, erp, operations, customer experience.",
-    "days_ago": 29,
-    "posted_ago": "29 days ago (2026-11-18)",
-    "applicants_num": 999,
-    "applicants_text": "LinkedIn (Click to view)",
+    "days_ago": 28,
+    "posted_ago": "4 weeks ago (2026-11-18)",
+    "applicants_num": 189,
+    "applicants_text": "🔴 189 applicants",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -990,8 +990,8 @@
     "direct_apply_url": null,
     "days_ago": 6,
     "posted_ago": "6 days ago (2026-12-11)",
-    "applicants_num": 999,
-    "applicants_text": "LinkedIn (Click to view)",
+    "applicants_num": 150,
+    "applicants_text": "🔴 121 applicants",
     "work_model": "Hybrid (Home Office)",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -1045,10 +1045,10 @@
       "erp"
     ],
     "why_fits": "Strong Product Management fit. Matches keywords: stakeholder, milestone, coordination, initiative, product management, product owner.",
-    "days_ago": 27,
-    "posted_ago": "27 days ago (2026-11-20)",
-    "applicants_num": 999,
-    "applicants_text": "LinkedIn (Click to view)",
+    "days_ago": 21,
+    "posted_ago": "3 weeks ago (2026-11-20)",
+    "applicants_num": 86,
+    "applicants_text": "🟡 86 applicants",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -1228,8 +1228,8 @@
       "pays_min_16": true
     },
     "direct_apply_url": "https://jobs.check24.de/jobs?location=Berlin&query=Werkstudent+%28m%2Fw%2Fd%29+Supply+Chain+Management+-+neues+Produkt",
-    "days_ago": 9,
-    "posted_ago": "9 days ago (2026-12-08)",
+    "days_ago": 7,
+    "posted_ago": "1 week ago (2026-12-08)",
     "applicants_num": 999,
     "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
@@ -1300,10 +1300,10 @@
       "pays_min_16": true
     },
     "direct_apply_url": null,
-    "days_ago": 8,
-    "posted_ago": "8 days ago (2026-12-09)",
-    "applicants_num": 999,
-    "applicants_text": "LinkedIn (Click to view)",
+    "days_ago": 7,
+    "posted_ago": "1 week ago (2026-12-09)",
+    "applicants_num": 28,
+    "applicants_text": "🟢 28 applicants",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -1444,10 +1444,10 @@
       "pays_min_16": true
     },
     "direct_apply_url": null,
-    "days_ago": 7,
-    "posted_ago": "7 days ago (2026-12-10)",
-    "applicants_num": 999,
-    "applicants_text": "LinkedIn (Click to view)",
+    "days_ago": 6,
+    "posted_ago": "6 days ago (2026-12-10)",
+    "applicants_num": 68,
+    "applicants_text": "🟡 68 applicants",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -2727,6 +2727,80 @@
     }
   },
   {
+    "id": "3aa4c87167",
+    "title": "Werkstudent im Projektmanagement (m/w/d)",
+    "company": "Dassbach Küchen Werksverkauf",
+    "location": "Berlin, Berlin, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4501671753",
+    "source": "Linkedin",
+    "date_posted": "2026-12-17",
+    "date_found": "2026-12-17 15:25",
+    "salary": "",
+    "description": "",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "project_management",
+    "category_label": "Project Management",
+    "match_score": 66,
+    "language_req": "Requires German (Title in German / No Desc)",
+    "is_english_friendly": false,
+    "employment_type": "WERKSTUDENT",
+    "employment_label": "🎓 Werkstudent (20h/wk)",
+    "is_student_legal": true,
+    "pays_min_16": true,
+    "benefits": [],
+    "extracted_pay": "💰 ~€16–19/h (~€1385–€1645/mo)",
+    "matched_keywords": [
+      "projektmanagement"
+    ],
+    "why_fits": "Strong Project Management fit. Matches keywords: projektmanagement.",
+    "commute": {
+      "commute_minutes": 25,
+      "within_limit": true,
+      "badge": "🚇 ~25 min (S1)",
+      "summary": "Central Berlin: ~25 min from Söhtstr. 16 via S1 direct",
+      "transit_route": "S1 Lichterfelde West -> Berlin City (~25 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€16–19/h",
+      "display": "💰 ~€16–19/h (~€1385–€1645/mo)",
+      "range_text": "~€16 – €19 / hour (Berlin Tech Benchmark)",
+      "monthly_estimate": "~€1385 – €1645 / month (at 20h/wk)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Tech / Scale-up",
+      "pays_min_16": true
+    },
+    "direct_apply_url": null,
+    "days_ago": 0,
+    "posted_ago": "🔥 Today (2026-12-17)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
+    "work_model": "Flexibles Office",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Werkstudent im Projektmanagement (m/w/d) role at Dassbach Küchen Werksverkauf. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I coordinated multi-market project milestones and cross-functional sprints across 9 countries, partnered with PMs to track delivery KPIs using SQL (Redash) dashboards, and standardized project documentation and rollout workflows.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about Dassbach Küchen Werksverkauf is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Werkstudent im Projektmanagement (m/w/d) role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
     "id": "7efe3c6a58",
     "title": "Digital Communications and Social Media Intern / Working Student",
     "company": "Women for Women International",
@@ -3409,6 +3483,80 @@
         "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I partnered closely with product managers and engineers to scope features, define user requirements, and roll out production web tools and AI knowledge bases across 9 European markets.",
         "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
         "What particularly excites me about Bling is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Product Manager role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
+    "id": "bbc98084e9",
+    "title": "Consultant Insurance Product Manager - Consulting (Financial Services) (w/m/d)",
+    "company": "EY",
+    "location": "Berlin, Berlin, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4320179311",
+    "source": "Linkedin",
+    "date_posted": "2026-12-15",
+    "date_found": "2026-12-17 15:25",
+    "salary": "",
+    "description": "",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "product_management",
+    "category_label": "Product Management",
+    "match_score": 53,
+    "language_req": "English Title (Pending Full Text)",
+    "is_english_friendly": true,
+    "employment_type": "FULL_TIME",
+    "employment_label": "⚠️ Full-Time (40h/wk)",
+    "is_student_legal": false,
+    "pays_min_16": true,
+    "benefits": [],
+    "extracted_pay": "💰 ~€52k–68k/yr (~€25–33/h) (Mid-level)",
+    "matched_keywords": [
+      "product manager"
+    ],
+    "why_fits": "Strong Product Management fit. Matches keywords: product manager.",
+    "commute": {
+      "commute_minutes": 25,
+      "within_limit": true,
+      "badge": "🚇 ~25 min (S1)",
+      "summary": "Central Berlin: ~25 min from Söhtstr. 16 via S1 direct",
+      "transit_route": "S1 Lichterfelde West -> Berlin City (~25 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€52k–68k/yr (~€25–33/h)",
+      "display": "💰 ~€52k–68k/yr (~€25–33/h) (Mid-level)",
+      "range_text": "~€25–33/h (Full-time) · ~€52.000 – €68.000 / year",
+      "monthly_estimate": "~€4.333 – €5.666/mo (= ~€25–33/h)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Professional/Manager",
+      "pays_min_16": true
+    },
+    "direct_apply_url": null,
+    "days_ago": 2,
+    "posted_ago": "⚡ 2 days ago (2026-12-15)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
+    "work_model": "Flexibles Office",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Consultant Insurance Product Manager - Consulting (Financial Services) (w/m/d) role at EY. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I partnered closely with product managers and engineers to scope features, define user requirements, and roll out production web tools and AI knowledge bases across 9 European markets.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about EY is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Consultant Insurance Product Manager - Consulting (Financial Services) (w/m/d) role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
       ]
     }
   },
@@ -6329,6 +6477,78 @@
     }
   },
   {
+    "id": "469d8459ea",
+    "title": "Werkstudent/-in Vertrieb/Business Development Public (all genders)",
+    "company": "adesso SE",
+    "location": "Berlin, Berlin, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4371390036",
+    "source": "Linkedin",
+    "date_posted": "2026-12-15",
+    "date_found": "2026-12-17 15:25",
+    "salary": "",
+    "description": "",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "project_management",
+    "category_label": "Project Management",
+    "match_score": 40,
+    "language_req": "German Domain (Construction/Admin/Legal - B1 Risk)",
+    "is_english_friendly": false,
+    "employment_type": "WERKSTUDENT",
+    "employment_label": "🎓 Werkstudent (20h/wk)",
+    "is_student_legal": true,
+    "pays_min_16": true,
+    "benefits": [],
+    "extracted_pay": "💰 ~€16–19/h (~€1385–€1645/mo)",
+    "matched_keywords": [],
+    "why_fits": "Strong Project Management fit. Matches keywords: Product team, SQL (Redash), quantitative analysis, AI evaluation tools.",
+    "commute": {
+      "commute_minutes": 25,
+      "within_limit": true,
+      "badge": "🚇 ~25 min (S1)",
+      "summary": "Central Berlin: ~25 min from Söhtstr. 16 via S1 direct",
+      "transit_route": "S1 Lichterfelde West -> Berlin City (~25 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€16–19/h",
+      "display": "💰 ~€16–19/h (~€1385–€1645/mo)",
+      "range_text": "~€16 – €19 / hour (Berlin Tech Benchmark)",
+      "monthly_estimate": "~€1385 – €1645 / month (at 20h/wk)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Tech / Scale-up",
+      "pays_min_16": true
+    },
+    "direct_apply_url": null,
+    "days_ago": 2,
+    "posted_ago": "⚡ 2 days ago (2026-12-15)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
+    "work_model": "Flexibles Office",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Werkstudent/-in Vertrieb/Business Development Public (all genders) role at adesso SE. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I coordinated multi-market project milestones and cross-functional sprints across 9 countries, partnered with PMs to track delivery KPIs using SQL (Redash) dashboards, and standardized project documentation and rollout workflows.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about adesso SE is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Werkstudent/-in Vertrieb/Business Development Public (all genders) role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
     "id": "70a094c4b7",
     "title": "Werkstudent:in Inbetriebsetzung - Datenanalyse, Digitalisierung und Prozessoptimierung – Brandenburg",
     "company": "Stadler",
@@ -6623,6 +6843,80 @@
     }
   },
   {
+    "id": "f669b5378b",
+    "title": "Junior Product Owner (m/w/d) – B2B IT Security Solutions",
+    "company": "Zertificon Solutions GmbH",
+    "location": "Neukölln, Berlin, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4502354692",
+    "source": "Linkedin",
+    "date_posted": "2026-12-17",
+    "date_found": "2026-12-17 15:25",
+    "salary": "",
+    "description": "",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "product_management",
+    "category_label": "Product Management",
+    "match_score": 28,
+    "language_req": "German Working Language (B1 Risk)",
+    "is_english_friendly": false,
+    "employment_type": "FULL_TIME",
+    "employment_label": "⚠️ Full-Time (40h/wk)",
+    "is_student_legal": false,
+    "pays_min_16": true,
+    "benefits": [],
+    "extracted_pay": "💰 ~€45k–55k/yr (~€22–26/h) (Junior/Associate)",
+    "matched_keywords": [
+      "product owner"
+    ],
+    "why_fits": "Strong Product Management fit. Matches keywords: product owner.",
+    "commute": {
+      "commute_minutes": 25,
+      "within_limit": true,
+      "badge": "🚇 ~25 min (S1/U-Bahn)",
+      "summary": "Estimated transit: ~25 min from Söhtstr. 16 via BVG/S-Bahn",
+      "transit_route": "S1 Lichterfelde West -> BVG (~25 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€45k–55k/yr (~€22–26/h)",
+      "display": "💰 ~€45k–55k/yr (~€22–26/h) (Junior/Associate)",
+      "range_text": "~€22–26/h (Full-time) · ~€45.000 – €55.000 / year",
+      "monthly_estimate": "~€3.750 – €4.583/mo (= ~€22–26/h)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Junior Tech/Operations",
+      "pays_min_16": true
+    },
+    "direct_apply_url": null,
+    "days_ago": 0,
+    "posted_ago": "🔥 Today (2026-12-17)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
+    "work_model": "Flexibles Office",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Junior Product Owner (m/w/d) – B2B IT Security Solutions role at Zertificon Solutions GmbH. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I partnered closely with product managers and engineers to scope features, define user requirements, and roll out production web tools and AI knowledge bases across 9 European markets.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about Zertificon Solutions GmbH is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Junior Product Owner (m/w/d) – B2B IT Security Solutions role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
     "id": "942a99da64",
     "title": "Technischer Produkt Manager (m/w/d) Traineeprogramm",
     "company": "CHECK24",
@@ -6763,6 +7057,78 @@
         "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I coordinated multi-market project milestones and cross-functional sprints across 9 countries, partnered with PMs to track delivery KPIs using SQL (Redash) dashboards, and standardized project documentation and rollout workflows.",
         "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
         "What particularly excites me about PALU is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Founders Associate (m/w/d) - Internationale Expansion role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
+    "id": "d1069c8864",
+    "title": "AI Founder’s Associate (m/f/d)",
+    "company": "CleverHR",
+    "location": "Berlin, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4500720773",
+    "source": "Linkedin",
+    "date_posted": "2026-12-15",
+    "date_found": "2026-12-17 15:25",
+    "salary": "",
+    "description": "",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "project_management",
+    "category_label": "Project Management",
+    "match_score": 27,
+    "language_req": "English Title (Pending Full Text)",
+    "is_english_friendly": true,
+    "employment_type": "FULL_TIME",
+    "employment_label": "⚠️ Full-Time (40h/wk)",
+    "is_student_legal": false,
+    "pays_min_16": true,
+    "benefits": [],
+    "extracted_pay": "💰 ~€45k–55k/yr (~€22–26/h) (Junior/Associate)",
+    "matched_keywords": [],
+    "why_fits": "Strong Project Management fit. Matches keywords: Product team, SQL (Redash), quantitative analysis, AI evaluation tools.",
+    "commute": {
+      "commute_minutes": 25,
+      "within_limit": true,
+      "badge": "🚇 ~25 min (S1)",
+      "summary": "Central Berlin: ~25 min from Söhtstr. 16 via S1 direct",
+      "transit_route": "S1 Lichterfelde West -> Berlin City (~25 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€45k–55k/yr (~€22–26/h)",
+      "display": "💰 ~€45k–55k/yr (~€22–26/h) (Junior/Associate)",
+      "range_text": "~€22–26/h (Full-time) · ~€45.000 – €55.000 / year",
+      "monthly_estimate": "~€3.750 – €4.583/mo (= ~€22–26/h)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Junior Tech/Operations",
+      "pays_min_16": true
+    },
+    "direct_apply_url": null,
+    "days_ago": 2,
+    "posted_ago": "⚡ 2 days ago (2026-12-15)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
+    "work_model": "Flexibles Office",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the AI Founder’s Associate (m/f/d) role at CleverHR. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I coordinated multi-market project milestones and cross-functional sprints across 9 countries, partnered with PMs to track delivery KPIs using SQL (Redash) dashboards, and standardized project documentation and rollout workflows.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about CleverHR is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the AI Founder’s Associate (m/f/d) role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
       ]
     }
   },
@@ -8346,6 +8712,154 @@
         "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I coordinated multi-market project milestones and cross-functional sprints across 9 countries, partnered with PMs to track delivery KPIs using SQL (Redash) dashboards, and standardized project documentation and rollout workflows.",
         "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
         "What particularly excites me about HRM CONSULTING GmbH is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the (Junior) Projektmanager Event & Catering (m/w/d) | Home Office möglich role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
+    "id": "5213d369f2",
+    "title": "Quereinsteiger Technischer Projektmanager (m/w/d)",
+    "company": "StackFuel",
+    "location": "Berlin, Berlin, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4501693387",
+    "source": "Linkedin",
+    "date_posted": "2026-12-17",
+    "date_found": "2026-12-17 15:25",
+    "salary": "",
+    "description": "",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "project_management",
+    "category_label": "Project Management",
+    "match_score": 13,
+    "language_req": "Requires German (Title in German / No Desc)",
+    "is_english_friendly": false,
+    "employment_type": "FULL_TIME",
+    "employment_label": "⚠️ Full-Time (40h/wk)",
+    "is_student_legal": false,
+    "pays_min_16": true,
+    "benefits": [],
+    "extracted_pay": "💰 ~€52k–68k/yr (~€25–33/h) (Mid-level)",
+    "matched_keywords": [
+      "projektmanager"
+    ],
+    "why_fits": "Strong Project Management fit. Matches keywords: projektmanager.",
+    "commute": {
+      "commute_minutes": 25,
+      "within_limit": true,
+      "badge": "🚇 ~25 min (S1)",
+      "summary": "Central Berlin: ~25 min from Söhtstr. 16 via S1 direct",
+      "transit_route": "S1 Lichterfelde West -> Berlin City (~25 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€52k–68k/yr (~€25–33/h)",
+      "display": "💰 ~€52k–68k/yr (~€25–33/h) (Mid-level)",
+      "range_text": "~€25–33/h (Full-time) · ~€52.000 – €68.000 / year",
+      "monthly_estimate": "~€4.333 – €5.666/mo (= ~€25–33/h)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Professional/Manager",
+      "pays_min_16": true
+    },
+    "direct_apply_url": null,
+    "days_ago": 0,
+    "posted_ago": "🔥 Today (2026-12-17)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
+    "work_model": "Flexibles Office",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Quereinsteiger Technischer Projektmanager (m/w/d) role at StackFuel. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I coordinated multi-market project milestones and cross-functional sprints across 9 countries, partnered with PMs to track delivery KPIs using SQL (Redash) dashboards, and standardized project documentation and rollout workflows.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about StackFuel is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Quereinsteiger Technischer Projektmanager (m/w/d) role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
+    "id": "9b572a70bc",
+    "title": "Associate Consultant (m/w/d) – Digital Products & Connected Car",
+    "company": "DRIVE Consulting",
+    "location": "Berlin, Berlin, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4416851424",
+    "source": "Linkedin",
+    "date_posted": "2026-12-17",
+    "date_found": "2026-12-17 15:25",
+    "salary": "",
+    "description": "",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "product_management",
+    "category_label": "Product Management",
+    "match_score": 13,
+    "language_req": "German Working Language (B1 Risk)",
+    "is_english_friendly": false,
+    "employment_type": "FULL_TIME",
+    "employment_label": "⚠️ Full-Time (40h/wk)",
+    "is_student_legal": false,
+    "pays_min_16": true,
+    "benefits": [],
+    "extracted_pay": "💰 ~€45k–55k/yr (~€22–26/h) (Junior/Associate)",
+    "matched_keywords": [
+      "digital product"
+    ],
+    "why_fits": "Strong Product Management fit. Matches keywords: digital product.",
+    "commute": {
+      "commute_minutes": 25,
+      "within_limit": true,
+      "badge": "🚇 ~25 min (S1)",
+      "summary": "Central Berlin: ~25 min from Söhtstr. 16 via S1 direct",
+      "transit_route": "S1 Lichterfelde West -> Berlin City (~25 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€45k–55k/yr (~€22–26/h)",
+      "display": "💰 ~€45k–55k/yr (~€22–26/h) (Junior/Associate)",
+      "range_text": "~€22–26/h (Full-time) · ~€45.000 – €55.000 / year",
+      "monthly_estimate": "~€3.750 – €4.583/mo (= ~€22–26/h)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Junior Tech/Operations",
+      "pays_min_16": true
+    },
+    "direct_apply_url": null,
+    "days_ago": 0,
+    "posted_ago": "🔥 Today (2026-12-17)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
+    "work_model": "Flexibles Office",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Associate Consultant (m/w/d) – Digital Products & Connected Car role at DRIVE Consulting. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I partnered closely with product managers and engineers to scope features, define user requirements, and roll out production web tools and AI knowledge bases across 9 European markets.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about DRIVE Consulting is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Associate Consultant (m/w/d) – Digital Products & Connected Car role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
       ]
     }
   },
@@ -10751,6 +11265,78 @@
         "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I partnered closely with product managers and engineers to scope features, define user requirements, and roll out production web tools and AI knowledge bases across 9 European markets.",
         "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
         "What particularly excites me about Coca-Cola Europacific Partners is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Werkstudent Nationale Distribution und Transportation (all genders), befr. bis 31.12.2027, Berlin role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
+    "id": "ede5480fea",
+    "title": "Werkstudent Prozesse & Lean",
+    "company": "HeyJobs",
+    "location": "Berlin, Berlin, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4495018144",
+    "source": "Linkedin",
+    "date_posted": "2026-12-17",
+    "date_found": "2026-12-17 15:25",
+    "salary": "",
+    "description": "",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "project_management",
+    "category_label": "Project Management",
+    "match_score": 10,
+    "language_req": "Requires German (Title in German / No Desc)",
+    "is_english_friendly": false,
+    "employment_type": "WERKSTUDENT",
+    "employment_label": "🎓 Werkstudent (20h/wk)",
+    "is_student_legal": true,
+    "pays_min_16": false,
+    "benefits": [],
+    "extracted_pay": "💰 ~€14–16/h (~€1212–€1385/mo)",
+    "matched_keywords": [],
+    "why_fits": "Strong Project Management fit. Matches keywords: Product team, SQL (Redash), quantitative analysis, AI evaluation tools.",
+    "commute": {
+      "commute_minutes": 25,
+      "within_limit": true,
+      "badge": "🚇 ~25 min (S1)",
+      "summary": "Central Berlin: ~25 min from Söhtstr. 16 via S1 direct",
+      "transit_route": "S1 Lichterfelde West -> Berlin City (~25 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€14–16/h",
+      "display": "💰 ~€14–16/h (~€1212–€1385/mo)",
+      "range_text": "~€14 – €16 / hour (Berlin Tech Benchmark)",
+      "monthly_estimate": "~€1212 – €1385 / month (at 20h/wk)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Standard Berlin",
+      "pays_min_16": false
+    },
+    "direct_apply_url": null,
+    "days_ago": 0,
+    "posted_ago": "🔥 Today (2026-12-17)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
+    "work_model": "Flexibles Office",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Werkstudent Prozesse & Lean role at HeyJobs. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I coordinated multi-market project milestones and cross-functional sprints across 9 countries, partnered with PMs to track delivery KPIs using SQL (Redash) dashboards, and standardized project documentation and rollout workflows.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about HeyJobs is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Werkstudent Prozesse & Lean role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
       ]
     }
   }
