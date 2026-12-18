@@ -1011,9 +1011,9 @@
     },
     "direct_apply_url": null,
     "days_ago": 7,
-    "posted_ago": "7 days ago (2026-12-11)",
-    "applicants_num": 999,
-    "applicants_text": "LinkedIn (Click to view)",
+    "posted_ago": "1 week ago (2026-12-11)",
+    "applicants_num": 150,
+    "applicants_text": "🔴 121 applicants",
     "work_model": "Hybrid (Home Office)",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -1068,9 +1068,9 @@
     ],
     "why_fits": "Strong Product Management fit. Matches keywords: stakeholder, milestone, coordination, initiative, product management, product owner.",
     "days_ago": 28,
-    "posted_ago": "28 days ago (2026-11-20)",
-    "applicants_num": 999,
-    "applicants_text": "LinkedIn (Click to view)",
+    "posted_ago": "4 weeks ago (2026-11-20)",
+    "applicants_num": 86,
+    "applicants_text": "🟡 86 applicants",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -1250,8 +1250,8 @@
       "pays_min_16": true
     },
     "direct_apply_url": "https://jobs.check24.de/jobs?location=Berlin&query=Werkstudent+%28m%2Fw%2Fd%29+Supply+Chain+Management+-+neues+Produkt",
-    "days_ago": 10,
-    "posted_ago": "10 days ago (2026-12-08)",
+    "days_ago": 7,
+    "posted_ago": "1 week ago (2026-12-08)",
     "applicants_num": 999,
     "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
@@ -1322,10 +1322,10 @@
       "pays_min_16": true
     },
     "direct_apply_url": null,
-    "days_ago": 9,
-    "posted_ago": "9 days ago (2026-12-09)",
-    "applicants_num": 999,
-    "applicants_text": "LinkedIn (Click to view)",
+    "days_ago": 7,
+    "posted_ago": "1 week ago (2026-12-09)",
+    "applicants_num": 28,
+    "applicants_text": "🟢 28 applicants",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -1466,10 +1466,10 @@
       "pays_min_16": true
     },
     "direct_apply_url": null,
-    "days_ago": 8,
-    "posted_ago": "8 days ago (2026-12-10)",
-    "applicants_num": 999,
-    "applicants_text": "LinkedIn (Click to view)",
+    "days_ago": 7,
+    "posted_ago": "1 week ago (2026-12-10)",
+    "applicants_num": 68,
+    "applicants_text": "🟡 68 applicants",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -1611,7 +1611,7 @@
     },
     "direct_apply_url": null,
     "days_ago": 7,
-    "posted_ago": "7 days ago (2026-12-11)",
+    "posted_ago": "1 week ago (2026-12-11)",
     "applicants_num": 999,
     "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Hybrid (Home Office)",
@@ -1900,8 +1900,8 @@
     "direct_apply_url": null,
     "days_ago": 2,
     "posted_ago": "⚡ 2 days ago (2026-12-16)",
-    "applicants_num": 999,
-    "applicants_text": "LinkedIn (Click to view)",
+    "applicants_num": 160,
+    "applicants_text": "🔴 160 applicants",
     "work_model": "Hybrid (Home Office)",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -2133,8 +2133,8 @@
       "pays_min_16": true
     },
     "direct_apply_url": null,
-    "days_ago": 8,
-    "posted_ago": "8 days ago (2026-12-10)",
+    "days_ago": 7,
+    "posted_ago": "1 week ago (2026-12-10)",
     "applicants_num": 999,
     "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
@@ -3585,6 +3585,80 @@
         "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I partnered closely with product managers and engineers to scope features, define user requirements, and roll out production web tools and AI knowledge bases across 9 European markets.",
         "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
         "What particularly excites me about EY is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Consultant Insurance Product Manager - Consulting (Financial Services) (w/m/d) role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
+    "id": "b3a722a0fa",
+    "title": "Product Manager",
+    "company": "Trading 212",
+    "location": "Berlin, Berlin, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4493455607",
+    "source": "Linkedin",
+    "date_posted": "2026-12-17",
+    "date_found": "2026-12-18 23:51",
+    "salary": "",
+    "description": "Our mission is to enable everyone to build wealth We reinvent how trading and investing work by creating exceptional products people love. Fostering a culture of excellence and high velocity is the key to our success. Тoday, we serve over 6 million clients, with more than €38 billion in assets under management — a testament to the scale and trust we’ve built in just a few years. The role You'll own a set of features inside a product area and work with a Senior Product Manager while you learn the business. Our teams cover trading and execution (order routing, settlement, corporate actions), tax-efficient investing and pensions (ISAs, SIPPs and German pension accounts), crypto, and client accounts and payments (onboarding, client money, cards and FX). You work directly with engineers and designers. What you'll do Prioritise your features with your manager, from client needs, product data and commercial goals Read the regulation, the API documentation and the operational process yourself, and bring a position to your Senior PM before Legal and Compliance review it Write the spec: client journey, business rules, data, integrations and acceptance criteria, detailed enough to build and test from Carry your decisions through delivery with Engineering, Design, Legal, Compliance and Operations, with senior support when you need it Take your features through testing and launch, then run them: monitoring, client feedback, the numbers, the next improvement What you need to have A product or a set of features you shipped yourself and can walk through in detail, including where it broke: a rounding rule, a time zone, a rule you got wrong, an API that changed under you Enough technical understanding to read documentation, follow a data flow and reason about system behaviour with engineers Your own numbers: you query the data yourself and can explain every figure you quote Evidence of regular use of AI in product work, including best practices What We Offer Real ownership from day one: your features, your spec, your launch, with a Senior Product Manager behind you A co-founder in your interview loop and in your work Challenges that will help you grow and realize your potential fast Opportunity to make a significant impact —you will build innovative services used by millions of investors to build wealth Work with smart, spirited, helpful, high-performing colleagues with a common goal An environment where nothing is set in stone Appreciation for your talent and ideas Generous remuneration package Bring your ambition to Europe’s fastest-growing mobile broker! We thank all applicants for their interest. Every candidate will receive a response from us, whether or not they are selected for an interview. All personal data of applicants is protected by law and treated with strict confidentiality.",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "product_management",
+    "category_label": "Product Management",
+    "match_score": 53,
+    "language_req": "English Title (Pending Full Text)",
+    "is_english_friendly": true,
+    "employment_type": "FULL_TIME",
+    "employment_label": "⚠️ Full-Time (40h/wk)",
+    "is_student_legal": false,
+    "pays_min_16": true,
+    "benefits": [],
+    "extracted_pay": "💰 ~€52k–68k/yr (~€25–33/h) (Mid-level)",
+    "matched_keywords": [
+      "product manager"
+    ],
+    "why_fits": "Strong Product Management fit. Matches keywords: product manager.",
+    "commute": {
+      "commute_minutes": 25,
+      "within_limit": true,
+      "badge": "🚇 ~25 min (S1)",
+      "summary": "Central Berlin: ~25 min from Söhtstr. 16 via S1 direct",
+      "transit_route": "S1 Lichterfelde West -> Berlin City (~25 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€52k–68k/yr (~€25–33/h)",
+      "display": "💰 ~€52k–68k/yr (~€25–33/h) (Mid-level)",
+      "range_text": "~€25–33/h (Full-time) · ~€52.000 – €68.000 / year",
+      "monthly_estimate": "~€4.333 – €5.666/mo (= ~€25–33/h)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Professional/Manager",
+      "pays_min_16": true
+    },
+    "direct_apply_url": null,
+    "days_ago": 1,
+    "posted_ago": "🔥 1 day ago (2026-12-17)",
+    "applicants_num": 150,
+    "applicants_text": "🔴 115 applicants",
+    "work_model": "Flexibles Office",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Product Manager role at Trading 212. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I partnered closely with product managers and engineers to scope features, define user requirements, and roll out production web tools and AI knowledge bases across 9 European markets.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about Trading 212 is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Product Manager role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
       ]
     }
   },
@@ -5407,6 +5481,171 @@
     }
   },
   {
+    "id": "a0cb6fd51c",
+    "title": "(Junior) Supply Chain Manager (m/w/d)",
+    "company": "LANCH",
+    "location": "Berlin, BE, Germany",
+    "job_url": "https://t.gohiring.com/h/466f9ae4417a5ede30166666497f04ba79bb4f6fb819888171b9f0430d086e62?source=Indeed",
+    "source": "Indeed",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-18 23:51",
+    "salary": "",
+    "description": "#### **About the role**\n\nOur food brands (Loco Chicken, Koco Chicken, Moco Chicken & Casita Carlita) run on products, many of them frozen, that have to arrive in the right condition, on time and in the right quantity, in hundreds of partner kitchens and our own QSR stores. As (Junior) Supply Chain Manager, you make sure that happens every single day, while we scale globally at high speed.\n\nYou take ownership of your own product groups and partners from day one, work closely with our Operations team and help build processes that keep up with our growth.\n\n**What you will do:**\n\n* **Planning & replenishment:** Own demand planning, ordering and stock levels for your product groups (frozen, chilled and dry) across stores, partner kitchens and warehouses.\n* **Frozen logistics:** Manage the flow of frozen goods from suppliers via warehouses and logistics partners to our kitchens, with a clear eye on the cold chain.\n* **Supplier & partner management:** Be the first point of contact for suppliers and logistics partners, follow up on delays and shortages and solve issues fast.\n* **KPI steering:** Track and improve service level, OOS rate, spoilage, forecast accuracy and OTIF.\n* **Process improvement:** Standardize and automate order and replenishment processes, e.g. with Google Sheets, Metabase, n8n or AI tools.\n* **Master data:** Keep article data, lead times, minimum order quantities and prices clean and up to date.\n* **Cross-functional work:** Work closely with Operations, Procurement, Finance and Product on launches, new locations and cost improvements.\n\n#### **About you**\n\n**To succeed in this role, you:**\n\n* You have hands-on experience with frozen food supply chains, e.g. at a food producer, wholesaler, QSR, food delivery or logistics company. Several internships or working student positions count.\n* You know what matters with frozen goods: cold chain, temperature requirements, best-before dates and HACCP.\n* You have gained first professional experience in supply chain, logistics, procurement or operations.\n* You thrive in a high-paced environment, keep calm when things go wrong and solve problems hands-on.\n* You are strong with numbers and confident in Google Sheets or Excel; basic SQL is a plus.\n* You communicate clearly in German and English, also with suppliers and logistics partners.\n* You have a degree in business, industrial engineering, logistics, food technology or a related field.\n\n**Nice to have:**\n\n* Experience with ERP or inventory management systems.\n* Experience in a high paced environment, such as a start-up or scale-up.\n* Knowledge of automation tools (n8n, Zapier) or Python.\n\n**What we offer:**\n\n* **Steep learning curve:** Real responsibility for your own product groups and partners from day one.\n* **Growth:** Build your supply chain career in one of the fastest-growing consumer companies in DACH.\n* **Great team:** Work with an experienced Operations team and flat hierarchies.\n* **Fair compensation:** A competitive salary and shares in LANCH.\n* **Flexibility:** Hybrid working and flexible working hours, with our office in Berlin.\n* **Team:** 70+ team members and team offsites every 16 weeks.\n\n**Additional information:**\n\nStart: as soon as possible. Location: Berlin (hybrid). We look forward to your application with your CV.\n\n#### **About us**\n\nLANCH is probably the fastest-growing consumer startup in Germany. It was founded by serial entrepreneurs and is backed by some of the best investors in Europe. Our vision is to build the food brands of tomorrow, today, across Virtual, QSR and Franchise. We operate several ghost kitchen brands, are expanding strongly internationally, and are driving a major store expansion with Loco Chicken. We are supported by HV Capital, Felix Capital and a group of superstar investors, including the founders of FlixBus, Gorillas, Flaschenpost, Glovo, Foodspring, Foodora, HelloFresh and Wolt, as well as some of the best-known personalities of our time, such as Knossi, Luciano, Mario Götze, André Schürrle and Trymacs.\n\n### **5 Reasons to join LANCH:**\n\n**1. Huge growth & even bigger growth ahead**  \nLANCH is the fastest growing consumer company in DACH ever and it’s still the very beginning. A journey like this brings massive career growth trajectory for you.  \n**2. Work with experiences founders & C-Level**  \nSerial founders who have exited companies to Netflix, DeliveryHero, Bird and experienced C-Level.  \n**3. Trusted by the best investors out there**  \nRaised oversubscribed pre-seed to Series A rounds in less than a year in the toughest venture market. Backed by Europe’s best investors such as HV Capital, Felix Capital, founders of FlixBus, Flaschenpost, Foodora, Foodspring, Glovo, Wolt or superstars like Mario Götze, Knossi, Luciano, André Schürrle & more.  \n**4. Early enough to have huge impact but late enough to know the business works & scales fast**  \nTiming is everything: joining LANCH now is the perfect timing. We already know the business works and we have already fulfilled over 4 million orders. However, we are still small and you will have massive impact and career growth ahead. Next up: Franchise Expansion India -> Building the 1000 stores they signed over there!  \n**5. Culture, fun, success - join a great team**  \n- We're growing incredibly fast - be prepared to learn a lot and take on responsibility.  \n\n* An exceptionally good and experienced team. Here you can build your career.\n* Fair compensation and shares in LANCH (for permanent employees).\n* 60+ team members after just 3 years and flat hierarchies.\n* Team offsites twice a year & regular onsites to connect face-to-face and strengthen our relationships.\n* Full autonomy at every level.",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "cx_operations",
+    "category_label": "Business & Data Operations",
+    "match_score": 44,
+    "language_req": "English Friendly (B1 OK)",
+    "is_english_friendly": true,
+    "employment_type": "FULL_TIME",
+    "employment_label": "⚠️ Full-Time (40h/wk)",
+    "is_student_legal": false,
+    "pays_min_16": true,
+    "benefits": [
+      {
+        "category": "remote",
+        "icon": "🏠",
+        "label": "Home Office / Hybrid"
+      },
+      {
+        "category": "events",
+        "icon": "🎉",
+        "label": "Team Events & Offsites"
+      }
+    ],
+    "extracted_pay": "💰 ~€45k–55k/yr (~€22–26/h) (Junior/Associate)",
+    "matched_keywords": [
+      "cross-functional",
+      "erp",
+      "n8n",
+      "operations",
+      "kpi",
+      "sql",
+      "process improvement"
+    ],
+    "why_fits": "Strong Business & Data Operations fit. Matches keywords: cross-functional, erp, n8n, operations, kpi, sql.",
+    "commute": {
+      "commute_minutes": 25,
+      "within_limit": true,
+      "badge": "🚇 ~25 min (S1)",
+      "summary": "Central Berlin: ~25 min from Söhtstr. 16 via S1 direct",
+      "transit_route": "S1 Lichterfelde West -> Berlin City (~25 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€45k–55k/yr (~€22–26/h)",
+      "display": "💰 ~€45k–55k/yr (~€22–26/h) (Junior/Associate)",
+      "range_text": "~€22–26/h (Full-time) · ~€45.000 – €55.000 / year",
+      "monthly_estimate": "~€3.750 – €4.583/mo (= ~€22–26/h)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Junior Tech/Operations",
+      "pays_min_16": true
+    },
+    "direct_apply_url": "https://t.gohiring.com/h/466f9ae4417a5ede30166666497f04ba79bb4f6fb819888171b9f0430d086e62?source=Indeed",
+    "days_ago": 0,
+    "posted_ago": "🔥 Today (2026-12-18)",
+    "applicants_num": 999,
+    "applicants_text": "Direct Portal (No counter)",
+    "work_model": "Hybrid (Home Office)",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the (Junior) Supply Chain Manager (m/w/d) role at LANCH. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I built a centralized Google Reviews & Trustpilot web portal with template-based smart reply suggestions and a one-click approval workflow, automated customer feedback classification across hundreds of European branch locations, and developed automated Price-Lead Offer Email workflows via REST APIs.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about LANCH is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the (Junior) Supply Chain Manager (m/w/d) role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
+    "id": "1ebe87655a",
+    "title": "Werkstudent/in - Partner Operations (Billing & Prozesse) (m/w/d)",
+    "company": "Octopus Energy",
+    "location": "Berlin, Berlin, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4504104522",
+    "source": "Linkedin",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-18 23:51",
+    "salary": "",
+    "description": "Wir sind nicht der lokale Stromanbieter um die Ecke. Wir sind das globale EnerTech-Unternehmen, das den Energiemarkt revolutionieren wird. Wir haben kein geringeres Ziel, als die global benötigte Energie 100% nachhaltig zu gestalten. Global, agil und zukunftsorientiert verändern wir den Energiemarkt mit neuer Technologie zum Besseren. Dabei sind unsere Ökostromtarife nur die Basis. Bereits seit 2022 installieren wir Wärmepumpen-Komplettlösungen mit eigenen Fachkräften. Außerdem arbeiten wir aktiv an der flächendeckenden Einführung von Smart Metern, Elektromobilitätslösungen und der eigenen Stromerzeugung aus Wind- und Sonnenenergie. Das schaffen wir allerdings nicht alleine, sondern dazu brauchen wir dich! Werde Teil unseres Teams und fordere den Status Quo heraus. Mit Energie, die gut für den Planeten ist und gut für dein Karma. 💚 Finde jetzt deinen Traumjob und werde Teil der Energierevolution von Octopus Energy Germany. Du willst die Energiewende nicht nur theoretisch im Studium behandeln, sondern operativ vorantreiben? Unterstütze Octopus Wärmepumpen dabei, unser Netzwerk aus SHK-Partnerbetrieben deutschlandweit auszubauen und die Wärmepumpen-Revolution zu skalieren. Deine Mission Rechnungsprüfung &amp; Abrechnungscontrolling: Du prüfst eingehende Partnerabrechnungen systematisch auf Plausibilität und Korrektheit anhand unserer Leistungsverzeichnisse, dokumentierst alles sauber und bereitest die Freigabe vor. Operations Support: Du packst im operativen Tagesgeschäft mit an und sorgst dafür, dass unsere Abläufe im Hintergrund reibungslos laufen, inklusive der Pflege unserer Datenbanken und Systeme sowie der Überwachung unserer Partner-Prozesse. Schnittstellenfunktion : Du kommunizierst freundlich und professionell mit unseren Handwerkspartnern und internen Projektleitern, um offene Fragen zu Abrechnungen oder administrativen Abläufen schnell und lösungsorientiert zu klären. Prozessmitgestaltung : Du hilfst aktiv dabei, unsere administrativen Abläufe im Bereich Partnermanagement und Onboarding effizienter zu gestalten und hältst unsere Datenbestände (CRM/Datenbanken) stets aktuell. Das sind NICHT deine Aufgaben Keine reine Buchhaltung im stillen Kämmerlein: Du prüfst nicht nur Zahlen, sondern stehst im direkten Austausch mit unseren Partnerbetrieben und internen Teams, um Lösungen zu finden. Kein stupides Abarbeiten: Du denkst mit! Deine Ideen zur Prozessoptimierung sind ausdrücklich erwünscht und fließen direkt in unsere Abläufe ein. Keine technische Planung oder Baustellenkoordination: Dein Fokus liegt klar auf den kaufmännischen und administrativen Prozessen im Hintergrund, nicht auf der technischen Auslegung von Anlagen Was DICH ausmacht Studium : Du bist aktuell eingeschrieben in einem Studiengang wie BWL, Wirtschaftswissenschaften, Wirtschaftsrecht oder einer vergleichbaren Fachrichtung. Tool-Expertise (zwingend erforderlich) : Du bist sicher im Umgang mit den gängigen Office-Tools (insbesondere Excel oder Google Sheets). Zudem bringst du zwingend praktische Erfahrung mit Airtable sowie im Bereich Vibe Coding mit. Arbeitsweise : Du arbeitest sehr gewissenhaft, strukturiert und detailorientiert und behältst auch bei hohem Dokumentenaufkommen stets konzentriert den Überblick. Organisation &amp; Drive: Du organisierst dich gut selbst und bringst eine ausgeprägte „Hands-on“-Mentalität mit: Du erkennst, wo Unterstützung im Team gebraucht wird, und packst eigeninitiativ mit an. Kommunikation : Du verfügst über sehr gute Deutschkenntnisse in Wort und Schrift für eine reibungslose, professionelle Kommunikation mit unseren Partnerbetrieben Deine Benefits bei uns: ✅ Vergünstigungen &amp; Vorsorge: - Aktienoptionen der Octopus Energy Group Ltd. - Monatlicher Zuschuss zum Nahverkehrsticket - Monatlicher Zuschuss zum Mittagessen - Vergünstigtes Fahrradleasing - Betriebliche Altersvorsorge ✅ Familie - Beratungsangebote und Unterstützung bei Kinderbetreuung über HeyNanny - Monatlicher Zuschuss zur Kinderbetreuung - Elterngeld-Bonus: Wir stocken dein Elterngeld für 3 Monate auf, damit du deine Elternzeit entspannter genießen kannst ✅ Sport &amp; Gesundheit - Zuzahlungen zu Fitness- Angeboten über Wellpass - Förderung deines mentalen Wohlbefindens mit unserem Partner Open Up ✅ Lernen &amp; Weiterbildung - Attraktive Weiterbildungsmöglichkeiten und Aufstiegsmöglichkeiten - Kostenlose Sprachkurse über Busuu ✅ Extra Goodies - Gutschein zu deinem Geburtstag _________________ Bereit, den Energiemarkt mit uns zu revolutionieren? Bewirb dich ganz einfach in nur wenigen Schritten. Wir freuen uns auf dich! Du findest die Stelle super spannend, bist dir aber unsicher, ob du alle Anforderungen zu 100% erfüllst? Bitte zögere nicht, dich trotzdem zu bewerben! P.S.: Octopusse gibt es in allen Farben, Formen und Größen. Wir freuen uns auf Mitarbeiter*innen jeden Geschlechts, Alters, jeder sexuellen Identität, Herkunft, Religion, Weltanschauung, mit und ohne Behinderungen. Für uns zählt nur eins: du passt zu uns und brennst darauf, etwas zu verändern. Where necessary, we sometimes use AI tools to help with parts of our hiring process, like reviewing applications or assessing responses. We’re lucky to receive a huge amount of interest, so these tools help our recruiters manage that volume, not replace them. Ultimately, every hiring decision (for example, whether to progress your application or not) is always made by a real person in our Talent team. If you’d like to know more about how we use your data, you can reach out to us via email at talent@octoenergy.com. We’re happy to help!",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "cx_operations",
+    "category_label": "Business & Data Operations",
+    "match_score": 44,
+    "language_req": "Requires German (Title in German / No Desc)",
+    "is_english_friendly": false,
+    "employment_type": "WERKSTUDENT",
+    "employment_label": "🎓 Werkstudent (20h/wk)",
+    "is_student_legal": true,
+    "pays_min_16": true,
+    "benefits": [],
+    "extracted_pay": "💰 ~€16–19/h (~€1385–€1645/mo)",
+    "matched_keywords": [
+      "operations"
+    ],
+    "why_fits": "Strong Business & Data Operations fit. Matches keywords: operations.",
+    "commute": {
+      "commute_minutes": 25,
+      "within_limit": true,
+      "badge": "🚇 ~25 min (S1)",
+      "summary": "Central Berlin: ~25 min from Söhtstr. 16 via S1 direct",
+      "transit_route": "S1 Lichterfelde West -> Berlin City (~25 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€16–19/h",
+      "display": "💰 ~€16–19/h (~€1385–€1645/mo)",
+      "range_text": "~€16 – €19 / hour (Berlin Tech Benchmark)",
+      "monthly_estimate": "~€1385 – €1645 / month (at 20h/wk)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Tech / Scale-up",
+      "pays_min_16": true
+    },
+    "direct_apply_url": null,
+    "days_ago": 0,
+    "posted_ago": "🔥 Today (2026-12-18)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
+    "work_model": "Flexibles Office",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Werkstudent/in - Partner Operations (Billing & Prozesse) (m/w/d) role at Octopus Energy. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I built a centralized Google Reviews & Trustpilot web portal with template-based smart reply suggestions and a one-click approval workflow, automated customer feedback classification across hundreds of European branch locations, and developed automated Price-Lead Offer Email workflows via REST APIs.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about Octopus Energy is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Werkstudent/in - Partner Operations (Billing & Prozesse) (m/w/d) role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
     "id": "f158d931dd",
     "title": "Operations Manager (Stellvertrende/r Direktor*in)",
     "company": "The Social Hub",
@@ -6582,6 +6821,77 @@
     }
   },
   {
+    "id": "bf8f5d381e",
+    "title": "Werkstudent*in Produktinnovation & Digitale Services",
+    "company": "Toll Collect GmbH",
+    "location": "Berlin, Berlin, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4502097708",
+    "source": "Linkedin",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-18 23:51",
+    "salary": "",
+    "description": "Sie möchten neben dem Studium praktische Erfahrung sammeln und verstehen, wie Prüfprozesse funktionieren? Als Werkstudent:in im Team Produktinnovation unterstützen Sie uns dabei, unsere digitalen Produkte und Services konsequent an den Bedürfnissen unserer Kund:innen auszurichten und weiterzuentwickeln. Sie arbeiten an der spannenden Schnittstelle zwischen Produktplanung, Marktanalyse und verschiedenen Fachbereichen – inklusive direkter Einblicke in agile Prozesse und die Umsetzung neuer Features. Hier bringen Sie sich ein Produktplanung &amp; Anforderungsmanagement: Sie unterstützen in der Pflege des Release-Train-Backlog in Jira, dokumentieren Epics sowie Abhängigkeiten und helfen dabei, neue Produktanforderungen strukturiert aufzubereiten und deren Wirkung zu bewerten. Agile Zusammenarbeit &amp; Wissensmanagement: Sie bringen sich aktiv in die Vorbereitung von Workshops, PI-Plannings und Abstimmungen ein, dokumentieren Ergebnisse in Confluence und Miro und pflegen Informations- sowie Schulungsunterlagen. Mögliche weitere Einsatzbereiche: Kunden-, Markt- &amp; Produktanalyse: Sie recherchieren Wettbewerbsentwicklungen, werten Kundenfeedback sowie Nutzungsdaten aus und leiten daraus konkrete Verbesserungspotenziale ab. Zudem unterstützen Sie bei der Vorbereitung und Durchführung von Kundenkommunikationskampagnen, z. B. durch die Erstellung von Texten, Anleitungen, Flyern etc. Das bringen Sie mit Studium: (noch mind. ein Jahr!) Eingeschriebene*r Student*in im Bereich BWL, Wirtschaftsinformatik, Wirtschaftsingenieurwesen, Marketing, Kommunikation oder einem vergleichbaren Studiengang. Erfahrung: Erste praktische Erfahrungen sind von Vorteil, aber kein Muss – Ihre Motivation zählt. Skills &amp; Mindset: Ausgeprägtes analytisches Denken, Kommunikationsstärke in Wort und Schrift, eine strukturierte und sorgfältige Arbeitsweise sowie hohe Eigeninitiative und Freude an der Arbeit im Team. (idealerweise erste Berührungspunkte mit Tools wie Jira, Confluence oder Miro) Interesse: Begeisterung für digitale Produkte, agile Arbeitsmethoden und kund*innenzentrierte Lösungen. Sprachkenntnisse: Sie beherrschen die deutsche Sprache mindestens auf C1-Niveau. Intensive Einarbeitung und Begleitung durch erfahrene Kolleg*innen Attraktiver Stundenlohn (17€/h) Hybrides Arbeitsmodell (bis zu drei Tage mobil möglich) Flexible Arbeitszeiten von Mo.-Fr. (Gleitzeit) Zentral gelegener Standort am Potsdamer Platz mit optimaler Verkehrsanbindung Mittags sparen in Partnerrestaurants dank 6 Euro Essenszulage Das klingt für Sie nach Ihrem neuen Werkstudent*innenjob? Dann bewerben Sie sich Jetzt ! Bei uns können Sie die in Ihrem Studium erlernte Theorie mit unserer Praxis verbinden und wichtige Erfahrungen für Ihre berufliche Entwicklung sammeln. Sie möchten uns bei unserer wichtigen Mission unterstützen? Dann freuen wir uns auf Ihre Bewerbungsunterlagen. Die Verarbeitung Ihrer personenbezogenen Daten erfolgt entsprechend unserer Datenschutzerklärung für Bewerbungen. Unser Bewerbungsprozess umfasst ein erstes Telefoninterview und ein Vorstellungsgespräch. Bewerbende mit einer Schwerbehinderung (w/m/d) werden bei gleicher Eignung bevorzugt eingestellt. Fragen vorab beantwortet Ihnen gerne Maja Schock unter der folgenden E-Mail: maja.schock@toll-collect.de Toll Collect GmbH Personalmanagement Linkstraße 4 10785 Berlin",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "project_management",
+    "category_label": "Project Management",
+    "match_score": 40,
+    "language_req": "Requires German (Title in German / No Desc)",
+    "is_english_friendly": false,
+    "employment_type": "WERKSTUDENT",
+    "employment_label": "🎓 Werkstudent (20h/wk)",
+    "is_student_legal": true,
+    "pays_min_16": true,
+    "benefits": [],
+    "extracted_pay": "💰 ~€16–19/h (~€1385–€1645/mo)",
+    "matched_keywords": [],
+    "why_fits": "Strong Project Management fit. Matches keywords: Product team, SQL (Redash), quantitative analysis, AI evaluation tools.",
+    "commute": {
+      "commute_minutes": 22,
+      "within_limit": true,
+      "badge": "🚇 ~22 min (S1 Direct)",
+      "summary": "Estimated transit: ~22 min from Söhtstr. 16 via BVG/S-Bahn",
+      "transit_route": "S1 Lichterfelde West -> BVG (~22 min)"
+    },
+    "compensation": {
+      "is_estimated": false,
+      "badge": "💰 €17/h",
+      "display": "💰 €17/h (Listed in text)",
+      "range_text": "€17.00/h",
+      "monthly_estimate": "~€1.472/mo (20h)",
+      "source": "Job Description",
+      "pays_min_16": true
+    },
+    "direct_apply_url": null,
+    "days_ago": 0,
+    "posted_ago": "🔥 Today (2026-12-18)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
+    "work_model": "Hybrid (Home Office)",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Werkstudent*in Produktinnovation & Digitale Services role at Toll Collect GmbH. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I coordinated multi-market project milestones and cross-functional sprints across 9 countries, partnered with PMs to track delivery KPIs using SQL (Redash) dashboards, and standardized project documentation and rollout workflows.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about Toll Collect GmbH is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Werkstudent*in Produktinnovation & Digitale Services role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
     "id": "f18a58a669",
     "title": "Knowledge Manager*in Architektur",
     "company": "Henn Architekten",
@@ -6725,6 +7035,78 @@
         "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I partnered closely with product managers and engineers to scope features, define user requirements, and roll out production web tools and AI knowledge bases across 9 European markets.",
         "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
         "What particularly excites me about Stadler is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Werkstudent:in Inbetriebsetzung - Datenanalyse, Digitalisierung und Prozessoptimierung – Brandenburg role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
+    "id": "3c2d993fa6",
+    "title": "Werkstudent (all genders) Produktion/Materialwirtschaft, befristet bis 31.03.2027",
+    "company": "Coca-Cola Europacific Partners",
+    "location": "Genshagen, Brandenburg, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4472463181",
+    "source": "Linkedin",
+    "date_posted": "2026-12-18",
+    "date_found": "2026-12-18 23:51",
+    "salary": "",
+    "description": "Werkstudent (all genders) im Bereich Produktion mit dem Schwerpunkt Materialwirtschaft, befristet bis 31.03.2027 Ohne uns gibt’s weder Coke, Fanta noch Sprite im Supermarktregal. Klingt verrückt, ist aber so. Denn wir sind Coca-Cola Europacific Partners Deutschland (CCEP) und verantworten bundesweit die Abfüllung und den Vertrieb von Coca-Cola Markenprodukten. Und damit das auch weiterhin so reibungslos funktioniert, brauchen wir Menschen wie dich in der Produktion! Unser Team soll nicht nur größer, sondern auch bunter werden. Es ist also egal, woher du kommst, woran du glaubst oder welches Geschlecht du hast. Bei uns zählt einzig und allein deine Persönlichkeit und deine Motivation. Davon hast du mehr als genug? Dann werde Teil von Deutschlands größtem Getränkehersteller und bring mit uns noch mehr Erfrischung in die Welt. Was wir dir bieten: Planungssicherheit: Bei uns gibt es feste Arbeitszeiten und verlässliche Schichtpläne. Schließlich ist es für deine private Planung unerlässlich zu wissen, wie du im Job eingebunden bist. Dabei versuchen wir, auf deine individuellen Wünsche Rücksicht zu nehmen. Unsere Erfahrung zeigt: Wir finden immer einen Weg. Persönliche Weiterentwicklung: Wir fordern dich nicht nur, sondern fördern dich auch. Mit einer Vielzahl an Netzwerkevents und Förderprogrammen, wie „Cross-Mentoring“ oder „She-Leads“ unterstützen wir deine individuelle Entwicklung. Bei uns steht deine Individualität im Mittelpunkt. Freie Getränke: Wer Getränke produziert, darf sie auch kostenfrei trinken. Ob am Arbeitsplatz, unterwegs oder zuhause - dir steht ein Kontingent zur Verfügung, bei dem du beherzt zugreifen kannst. In diesem Sinne: Prost, auf unsere Zukunft. Dein Profil: Wir suchen Menschen, keine Nummern! Unterschiedliche Werdegänge sind für uns selbstverständlich. Entscheidend sind deine Persönlichkeit und deine Motivation. Deshalb freuen wir uns auch dann über deine Bewerbung, wenn du nicht alle Anforderungen erfüllst. Eingeschriebener Student (z. B. Lebensmitteltechnologie, Maschinenbau, Wirtschaftsingenieurwesen) Erste praktische Erfahrungen wünschenswert Sicherer Umgang mit Microsoft Office Teamfähigkeit und Spaß an Zusammenarbeit Deine Aufgaben: Eigenverantwortliche Bearbeitung von Projekten im Bereich Produktion/Materialwirtschaft und Unterstützung im Tagesgeschäft Erstellung, Auswertung und Pflege von Inventurlisten sowie Durchführung von Inventuren gemäß Inventurrichtlinie und SOX- Vorgaben Sicherstellung eines optimalen Bestellprozesses sowie der Lieferfähigkeit von Roh-/Hilfs-/Betriebsstoffen Kontinuierliche Prozessverbesserung der Materialwirtschaft sowie die Erstellung und Optimierung der Reporte und Auswertungen Was du sonst noch wissen solltest: Wir wollen die Stelle gerne zum 01.07.2026 mit 20 Stunden pro Woche besetzen. Eine Erhöhung der Arbeitsstunden ist in der vorlesungsfreien Zeit möglich.",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "project_management",
+    "category_label": "Project Management",
+    "match_score": 35,
+    "language_req": "Requires German (Title in German / No Desc)",
+    "is_english_friendly": false,
+    "employment_type": "WERKSTUDENT",
+    "employment_label": "🎓 Werkstudent (20h/wk)",
+    "is_student_legal": true,
+    "pays_min_16": true,
+    "benefits": [],
+    "extracted_pay": "💰 ~€16–19/h (~€1385–€1645/mo)",
+    "matched_keywords": [],
+    "why_fits": "Strong Project Management fit. Matches keywords: Product team, SQL (Redash), quantitative analysis, AI evaluation tools.",
+    "commute": {
+      "commute_minutes": 22,
+      "within_limit": true,
+      "badge": "🚇 ~22 min (S1 Direct)",
+      "summary": "Estimated transit: ~22 min from Söhtstr. 16 via BVG/S-Bahn",
+      "transit_route": "S1 Lichterfelde West -> BVG (~22 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€16–19/h",
+      "display": "💰 ~€16–19/h (~€1385–€1645/mo)",
+      "range_text": "~€16 – €19 / hour (Berlin Tech Benchmark)",
+      "monthly_estimate": "~€1385 – €1645 / month (at 20h/wk)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Tech / Scale-up",
+      "pays_min_16": true
+    },
+    "direct_apply_url": null,
+    "days_ago": 0,
+    "posted_ago": "🔥 Today (2026-12-18)",
+    "applicants_num": 82,
+    "applicants_text": "🟡 82 applicants",
+    "work_model": "Flexibles Office",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Werkstudent (all genders) Produktion/Materialwirtschaft, befristet bis 31.03.2027 role at Coca-Cola Europacific Partners. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I partnered closely with product managers and engineers to scope features, define user requirements, and roll out production web tools and AI knowledge bases across 9 European markets.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about Coca-Cola Europacific Partners is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Werkstudent (all genders) Produktion/Materialwirtschaft, befristet bis 31.03.2027 role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
       ]
     }
   },
