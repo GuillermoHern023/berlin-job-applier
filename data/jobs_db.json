@@ -657,8 +657,8 @@
       "pays_min_16": false
     },
     "direct_apply_url": null,
-    "days_ago": 5,
-    "posted_ago": "5 days ago (2026-12-19)",
+    "days_ago": 6,
+    "posted_ago": "6 days ago (2026-12-19)",
     "applicants_num": 150,
     "applicants_text": "🔴 101 applicants",
     "work_model": "Flexibles Office",
@@ -731,10 +731,10 @@
       "pays_min_16": true
     },
     "direct_apply_url": null,
-    "days_ago": 2,
-    "posted_ago": "⚡ 2 days ago (2026-12-22)",
+    "days_ago": 3,
+    "posted_ago": "⚡ 3 days ago (2026-12-22)",
     "applicants_num": 150,
-    "applicants_text": "🔴 104 applicants",
+    "applicants_text": "🔴 106 applicants",
     "work_model": "Hybrid (Home Office)",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -1118,8 +1118,8 @@
     "direct_apply_url": null,
     "days_ago": 7,
     "posted_ago": "1 week ago (2026-12-16)",
-    "applicants_num": 198,
-    "applicants_text": "🔴 198 applicants",
+    "applicants_num": 199,
+    "applicants_text": "🔴 199 applicants",
     "work_model": "Hybrid (Home Office)",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -1261,9 +1261,9 @@
     },
     "direct_apply_url": null,
     "days_ago": 1,
-    "posted_ago": "🔥 1 day ago (2026-12-24)",
-    "applicants_num": 41,
-    "applicants_text": "🟡 41 applicants",
+    "posted_ago": "🔥 Yesterday (2026-12-24)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -1333,9 +1333,9 @@
     },
     "direct_apply_url": null,
     "days_ago": 0,
-    "posted_ago": "🔥 4 hours ago (2026-12-25)",
-    "applicants_num": 150,
-    "applicants_text": "🔴 126 applicants",
+    "posted_ago": "🔥 Today (2026-12-25)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -1406,10 +1406,10 @@
       "pays_min_16": true
     },
     "direct_apply_url": "https://jobs.siemens.com/careers?query=Werkstudent+%28w%2Fm%2Fd%29+PMO+und+Projektleitungsunterst%C3%BCtzung&location=Berlin",
-    "days_ago": 2,
-    "posted_ago": "⚡ 2 days ago (2026-12-22)",
-    "applicants_num": 36,
-    "applicants_text": "🟡 36 applicants",
+    "days_ago": 3,
+    "posted_ago": "⚡ 3 days ago (2026-12-22)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -1482,9 +1482,9 @@
     },
     "direct_apply_url": null,
     "days_ago": 0,
-    "posted_ago": "🔥 1 hour ago (2026-12-25)",
-    "applicants_num": 70,
-    "applicants_text": "🟡 70 applicants",
+    "posted_ago": "🔥 Today (2026-12-25)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -6563,6 +6563,80 @@
         "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I coordinated multi-market project milestones and cross-functional sprints across 9 countries, partnered with PMs to track delivery KPIs using SQL (Redash) dashboards, and standardized project documentation and rollout workflows.",
         "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
         "What particularly excites me about Flatpay is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Project Manager Commercial (m/w/d) role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
+      ]
+    }
+  },
+  {
+    "id": "67e666f56b",
+    "title": "Product Owner Awareness & Lead Acquisition East (M/F/D)",
+    "company": "LYNX Beleggen",
+    "location": "Berlin, Germany",
+    "job_url": "https://www.linkedin.com/jobs/view/4489931154",
+    "source": "Linkedin",
+    "date_posted": "2026-12-25",
+    "date_found": "2026-12-25 20:23",
+    "salary": "",
+    "description": "As Product Owner Awareness &amp; Lead Acquisition East , you turn the squad’s marketing strategy into a clear, ready-to-build backlog for our Eastern and Central European markets. You’ll support work on landing pages, tracking, lead capture and marketing automation, and translate campaign priorities into epics and user stories the squad can deliver. This is an entry-level product role for mid-career professionals eager to learn product ownership in a fast-moving marketing/growth context. What You’ll Do Support the Senior Product Manager with backlog maintenance, sprint prep and progress tracking. Translate strategy and campaign priorities into epics, user stories and acceptance criteria. Gather requirements from Marketing, Sales, Data, Design, Engineering and Compliance. Support funnel and campaign optimisation — traffic, landing pages, lead capture, conversion. Maintain backlog quality so stories meet the Definition of Ready before sprint planning. Help interpret metrics like MQLs, cost per lead, conversion rate and ROMI. Who You Are You’re curious about digital marketing and lead generation, and ready to grow your product craft. 2–5 years as a Product Owner. Basic understanding of digital marketing, acquisition funnels and lead generation. Comfort with spreadsheets/BI basics; willingness to learn SQL or experimentation tools. Fluent English; German or Czech strongly preferred for the East market context. Nice to have Experience within fintech, brokerage or financial services. Experience with CRM platforms, marketing automation or lead management workflows. Exposure to SEO, SEA or paid media platforms. What We Offer A competitive salary based on experience. Flexible working hours at our office in the heart of the city. A fixed 13th-month salary. Travel expense reimbursement. An annual training budget of €2,000, freely allocated to your professional development. Team outings, social drinks, and an annual weekend trip with the entire team. Who We Are “LYNX helps you invest in yourself.” “Working at LYNX means joining the LYNX family.” “The development opportunities make LYNX the best place to work.” This is what our employees say about LYNX, and it reflects exactly what we aim to offer: an environment where you can get the best out of yourself. From our offices in Amsterdam, Ghent, Berlin, and Prague, we work every day to provide private and professional clients with the best trading opportunities through a fast, user-friendly, and reliable platform. LYNX is an international FinTech company where around 300 colleagues contribute to client success across Europe in an informal, collaborative, and growth-oriented environment. We’re an equal-opportunity employer. We welcome applications from all suitably qualified and eligible candidates without attention to gender identity/expression, age, racial, ethnic and cultural background, religion and beliefs, sexual orientation/identity, disability or neurodiversity. We're an equal-opportunity employer. We welcome applications from all suitably qualified and eligible candidates without attention to gender identity/expression, age, racial, ethnic and cultural background, religion and beliefs, sexual orientation/identity, disability or neurodiversity.",
+    "status": "New",
+    "cv_pdf": "",
+    "cover_letter_pdf": "",
+    "cv_url": "",
+    "cover_letter_url": "",
+    "notes": "",
+    "synced_to_sheets": false,
+    "category_id": "product_management",
+    "category_label": "Product Management",
+    "match_score": 28,
+    "language_req": "German Working Language (B1 Risk)",
+    "is_english_friendly": false,
+    "employment_type": "FULL_TIME",
+    "employment_label": "⚠️ Full-Time (40h/wk)",
+    "is_student_legal": false,
+    "pays_min_16": true,
+    "benefits": [],
+    "extracted_pay": "💰 ~€52k–68k/yr (~€25–33/h) (Mid-level)",
+    "matched_keywords": [
+      "product owner"
+    ],
+    "why_fits": "Strong Product Management fit. Matches keywords: product owner.",
+    "commute": {
+      "commute_minutes": 25,
+      "within_limit": true,
+      "badge": "🚇 ~25 min (S1)",
+      "summary": "Central Berlin: ~25 min from Söhtstr. 16 via S1 direct",
+      "transit_route": "S1 Lichterfelde West -> Berlin City (~25 min)"
+    },
+    "compensation": {
+      "is_estimated": true,
+      "badge": "💰 ~€52k–68k/yr (~€25–33/h)",
+      "display": "💰 ~€52k–68k/yr (~€25–33/h) (Mid-level)",
+      "range_text": "~€25–33/h (Full-time) · ~€52.000 – €68.000 / year",
+      "monthly_estimate": "~€4.333 – €5.666/mo (= ~€25–33/h)",
+      "source": "Berlin Benchmark Estimate",
+      "tier": "Professional/Manager",
+      "pays_min_16": true
+    },
+    "direct_apply_url": null,
+    "days_ago": 0,
+    "posted_ago": "🔥 Today (2026-12-25)",
+    "applicants_num": 52,
+    "applicants_text": "🟡 52 applicants",
+    "work_model": "Flexibles Office",
+    "is_100_onsite": false,
+    "tailored_preview": {
+      "selected_bullets": [
+        "Managed the <strong>end-to-end rollout, stakeholder alignment, and continuous optimization</strong> of an <strong>AI voice bot across 9 international markets</strong> within a cross-functional product team, routing <strong>millions of calls</strong>, increasing inbound answer rates by <strong>over 80%</strong>, and lifting call-to-booking conversion by <strong>over 50%</strong>.",
+        "Implemented, structured, and maintained an <strong>AI chatbot, voicebot prompting &amp; FAQs, and AI knowledge bases</strong>, coordinating multi-market releases and answer-accuracy improvements across <strong>hundreds of thousands of customer conversations</strong>.",
+        "Scoped operational bottlenecks and built an internal <strong>AI Conversation QA &amp; Evaluation web tool</strong> with <strong>automated workflows and bulk-review evaluation pipelines</strong>, standardizing how cross-market teams audit and benchmark AI quality.",
+        "Partnered with <strong>3 project managers</strong> to track <strong>project milestones and multi-market KPIs</strong>, performing <strong>quantitative analysis on complex datasets</strong> using <strong>SQL (Redash)</strong> and Advanced Excel to build automated company-wide dashboards.",
+        "Developed an <strong>automated Price-Lead Offer Email tool</strong> integrating internal admin systems, <strong>REST APIs, and low-code automation workflows</strong> to extract customer data and auto-generate personalized offer emails.",
+        "Built and rolled out a centralized <strong>Google Reviews &amp; Trustpilot web portal</strong> in <strong>Google Apps Script</strong> with template-based smart reply suggestions, aligning operations teams onto a <strong>one-click approval workflow</strong>."
+      ],
+      "cover_letter_paragraphs": [
+        "I am writing to apply for the Product Owner Awareness & Lead Acquisition East (M/F/D) role at LYNX Beleggen. With a Bachelor’s in Digital Product Management, ongoing Master’s studies in International Business Management in Berlin, and over two years of hands-on experience at AUTO1 Group scaling AI operations, data reporting, and internal tooling, I combine analytical rigor with proactive builder execution to deliver immediate value to your team.",
+        "In my role as Junior Project Manager at AUTO1 Group in Berlin (since 2024, progressing from Intern to Working Student), I collaborate daily across Product, Engineering, and Operations teams in 9 European markets. I helped drive the end-to-end rollout and continuous optimization of our AI voice bot (routing millions of calls, increasing inbound answer rates by over 80%, and lifting call-to-booking conversion by over 50%), while shipping a suite of production internal tools and workflow automations. I partnered closely with product managers and engineers to scope features, define user requirements, and roll out production web tools and AI knowledge bases across 9 European markets.",
+        "Beyond daily operations, I thrive on untangling disorganized data and turning operational friction into clean, repeatable processes. I write SQL queries in Redash and build dashboards in Looker Studio, Tableau, and Excel to provide reliable metrics. When off-the-shelf software falls short, I prototype lightweight internal tools using JavaScript and REST APIs. Working in an international Berlin environment, I communicate fluently in English (C1/C2) and Spanish (native), with working German (B1).",
+        "What particularly excites me about LYNX Beleggen is the opportunity to bring this blend of product operations discipline, SQL analytics, and builder execution to your team in the Product Owner Awareness & Lead Acquisition East (M/F/D) role. Thank you for your time and consideration—I look forward to discussing how I can contribute in an interview."
       ]
     }
   },
