@@ -50,8 +50,8 @@
       "pays_min_16": true
     },
     "direct_apply_url": null,
-    "days_ago": 1,
-    "posted_ago": "🔥 1 day ago (2026-12-28)",
+    "days_ago": 2,
+    "posted_ago": "⚡ 2 days ago (2026-12-28)",
     "applicants_num": 999,
     "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
@@ -459,7 +459,7 @@
     "days_ago": 7,
     "posted_ago": "1 week ago (2026-12-22)",
     "applicants_num": 150,
-    "applicants_text": "🔴 141 applicants",
+    "applicants_text": "🔴 142 applicants",
     "work_model": "Hybrid (Home Office)",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -531,8 +531,8 @@
     "direct_apply_url": null,
     "days_ago": 7,
     "posted_ago": "1 week ago (2026-12-23)",
-    "applicants_num": 34,
-    "applicants_text": "🟢 34 applicants",
+    "applicants_num": 35,
+    "applicants_text": "🟢 35 applicants",
     "work_model": "Hybrid (Home Office)",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -586,11 +586,11 @@
     ],
     "why_fits": "Strong Business & Data Operations fit. Matches keywords: operations.",
     "commute": {
-      "commute_minutes": 25,
+      "commute_minutes": 22,
       "within_limit": true,
-      "badge": "🚇 ~25 min (S1)",
-      "summary": "Central Berlin: ~25 min from Söhtstr. 16 via S1 direct",
-      "transit_route": "S1 Lichterfelde West -> Berlin City (~25 min)"
+      "badge": "🚇 ~22 min (S1 Direct)",
+      "summary": "Estimated transit: ~22 min from Söhtstr. 16 via BVG/S-Bahn",
+      "transit_route": "S1 Lichterfelde West -> BVG (~22 min)"
     },
     "compensation": {
       "is_estimated": true,
@@ -603,11 +603,11 @@
       "pays_min_16": true
     },
     "direct_apply_url": null,
-    "days_ago": 0,
-    "posted_ago": "🔥 22 hours ago (2026-12-30)",
-    "applicants_num": 83,
-    "applicants_text": "🟡 83 applicants",
-    "work_model": "Flexibles Office",
+    "days_ago": 1,
+    "posted_ago": "🔥 1 day ago (2026-12-29)",
+    "applicants_num": 91,
+    "applicants_text": "🟡 91 applicants",
+    "work_model": "Hybrid (Home Office)",
     "is_100_onsite": false,
     "tailored_preview": {
       "selected_bullets": [
@@ -845,8 +845,8 @@
     "direct_apply_url": null,
     "days_ago": 6,
     "posted_ago": "6 days ago (2026-12-24)",
-    "applicants_num": 999,
-    "applicants_text": "LinkedIn (Click to view)",
+    "applicants_num": 45,
+    "applicants_text": "🟡 45 applicants",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -1132,7 +1132,7 @@
     },
     "direct_apply_url": "https://jobs.check24.de/jobs?location=Berlin&query=Werkstudent+%28m%2Fw%2Fd%29+Supply+Chain+Management+-+neues+Produkt",
     "days_ago": 0,
-    "posted_ago": "🔥 3 hours ago (2026-12-30)",
+    "posted_ago": "🔥 Today (2026-12-30)",
     "applicants_num": 999,
     "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
@@ -1205,10 +1205,10 @@
       "pays_min_16": true
     },
     "direct_apply_url": "https://jobs.siemens.com/careers?query=Werkstudent+%28w%2Fm%2Fd%29+PMO+und+Projektleitungsunterst%C3%BCtzung&location=Berlin",
-    "days_ago": 7,
-    "posted_ago": "1 week ago (2026-12-22)",
-    "applicants_num": 50,
-    "applicants_text": "🟡 50 applicants",
+    "days_ago": 8,
+    "posted_ago": "8 days ago (2026-12-22)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -1282,8 +1282,8 @@
     "direct_apply_url": null,
     "days_ago": 5,
     "posted_ago": "5 days ago (2026-12-25)",
-    "applicants_num": 84,
-    "applicants_text": "🟡 84 applicants",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -1593,10 +1593,10 @@
       "pays_min_16": true
     },
     "direct_apply_url": null,
-    "days_ago": 7,
-    "posted_ago": "1 week ago (2026-12-21)",
-    "applicants_num": 25,
-    "applicants_text": "🟢 25 applicants",
+    "days_ago": 9,
+    "posted_ago": "9 days ago (2026-12-21)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Hybrid (Home Office)",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -1666,10 +1666,10 @@
       "pays_min_16": true
     },
     "direct_apply_url": null,
-    "days_ago": 7,
-    "posted_ago": "1 week ago (2026-12-21)",
-    "applicants_num": 29,
-    "applicants_text": "🟢 29 applicants",
+    "days_ago": 9,
+    "posted_ago": "9 days ago (2026-12-21)",
+    "applicants_num": 999,
+    "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Hybrid (Home Office)",
     "is_100_onsite": false,
     "tailored_preview": {
@@ -1814,8 +1814,8 @@
       "pays_min_16": true
     },
     "direct_apply_url": null,
-    "days_ago": 7,
-    "posted_ago": "1 week ago (2026-12-21)",
+    "days_ago": 9,
+    "posted_ago": "9 days ago (2026-12-21)",
     "applicants_num": 999,
     "applicants_text": "LinkedIn (Click to view)",
     "work_model": "Flexibles Office",
